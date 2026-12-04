@@ -1,0 +1,220 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - complementary [ref=f3e3]:
+      - generic [ref=f3e4]:
+        - link "TI-1C Class Portal TRK // 2026" [ref=f3e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=f3e6]: TI-1C
+          - generic [ref=f3e7]: Class Portal
+          - generic [ref=f3e8]: TRK // 2026
+        - navigation [ref=f3e10]:
+          - link "Ringkasan" [ref=f3e11] [cursor=pointer]:
+            - /url: /dashboard
+            - generic [aria-hidden] [ref=f3e12]: dashboard
+            - text: Ringkasan
+          - link "Pengumuman" [ref=f3e13] [cursor=pointer]:
+            - /url: /dashboard/pengumuman
+            - generic [aria-hidden] [ref=f3e14]: campaign
+            - text: Pengumuman
+          - link "Tugas" [ref=f3e15] [cursor=pointer]:
+            - /url: /dashboard/tugas
+            - generic [aria-hidden] [ref=f3e16]: task_alt
+            - text: Tugas
+          - link "Mata Kuliah" [ref=f3e17] [cursor=pointer]:
+            - /url: /dashboard/matkul
+            - generic [aria-hidden] [ref=f3e18]: menu_book
+            - text: Mata Kuliah
+          - link "Kas Kelas" [ref=f3e19] [cursor=pointer]:
+            - /url: /dashboard/kas
+            - generic [aria-hidden] [ref=f3e20]: payments
+            - text: Kas Kelas
+          - link "Jadwal" [ref=f3e21] [cursor=pointer]:
+            - /url: /dashboard/jadwal
+            - generic [aria-hidden] [ref=f3e22]: calendar_month
+            - text: Jadwal
+          - link "Admin" [ref=f3e23] [cursor=pointer]:
+            - /url: /dashboard/admin
+            - generic [aria-hidden] [ref=f3e24]: admin_panel_settings
+            - text: Admin
+      - generic [ref=f3e25]:
+        - generic [ref=f3e26]:
+          - paragraph [ref=f3e27]: FAUZAN
+          - paragraph [ref=f3e28]: ketua · Master Architect
+        - link "Ganti Password" [ref=f3e29] [cursor=pointer]:
+          - /url: /ganti-password
+          - generic [aria-hidden] [ref=f3e30]: lock
+          - text: Ganti Password
+        - button "Keluar" [ref=f3e32]:
+          - generic [aria-hidden] [ref=f3e33]: logout
+          - text: Keluar
+    - main [ref=f3e35]:
+      - generic [ref=f3e36]:
+        - generic [ref=f3e38]:
+          - generic [ref=f3e39]: TRACKER // TUGAS
+          - heading "Pelacak Tugas" [level=1] [ref=f3e40]
+          - paragraph [ref=f3e41]: Tandai status pribadimu untuk setiap tugas. Status hanya terlihat olehmu.
+        - generic [ref=f3e42]:
+          - article [ref=f3e43]:
+            - generic [ref=f3e44]: Total
+            - generic [ref=f3e45]: "4"
+          - article [ref=f3e46]:
+            - generic [ref=f3e47]: Selesai
+            - generic [ref=f3e48]: "0"
+          - article [ref=f3e49]:
+            - generic [ref=f3e50]: Tersisa
+            - generic [ref=f3e51]: "4"
+        - generic [ref=f3e52]:
+          - generic [ref=f3e53]:
+            - heading "Tambah Tugas" [level=2] [ref=f3e54]
+            - generic [aria-hidden] [ref=f3e55]: assignment_add
+          - generic [ref=f3e56]:
+            - generic [ref=f3e57]:
+              - generic [ref=f3e58]:
+                - generic [ref=f3e59]: Judul Tugas
+                - textbox "Judul Tugas" [ref=f3e60]:
+                  - /placeholder: Judul tugas
+              - generic [ref=f3e61]:
+                - generic [ref=f3e62]: Mata Kuliah
+                - combobox "Mata Kuliah" [ref=f3e63]:
+                  - option "Pilih mata kuliah" [disabled] [selected]
+                  - option "Algoritma dan Pemrograman"
+                  - option "Arsitektur dan Organisasi Komputer"
+                  - option "Bahasa Indonesia"
+                  - option "Desain Grafis dan Multimedia"
+                  - option "Etika Profesi & K3"
+                  - option "Matematika Diskrit"
+                  - option "Pengantar Sistem Informasi"
+                  - option "Sistem Basis Data"
+                  - option "Sistem Operasi"
+              - generic [ref=f3e64]:
+                - generic [ref=f3e65]: Tempat Pengumpulan
+                - textbox "Tempat Pengumpulan" [ref=f3e66]:
+                  - /placeholder: "Contoh: Google Classroom"
+              - generic [ref=f3e67]:
+                - generic [ref=f3e68]: Deadline
+                - textbox "Deadline" [ref=f3e69]
+            - generic [ref=f3e70]:
+              - generic [ref=f3e71]: Deskripsi
+              - textbox "Deskripsi" [ref=f3e72]:
+                - /placeholder: Detail tugas...
+            - button "Simpan Tugas" [ref=f3e73]:
+              - generic [aria-hidden] [ref=f3e74]: add_task
+              - text: Simpan Tugas
+        - generic [ref=f3e75]:
+          - generic [ref=f3e76]:
+            - generic [ref=f3e77]:
+              - generic [ref=f3e78]:
+                - generic [ref=f3e79]:
+                  - generic [ref=f3e80]: Algoritma dan Pemrograman
+                  - generic [ref=f3e81]: 5 hari lagi
+                  - generic [ref=f3e82]: Belum
+                - heading "Implementasi Sorting & Searching" [level=2] [ref=f3e83]
+                - paragraph [ref=f3e84]: "Kumpul di: EL | MST-305 / Google Drive · Deadline 09 Des 2026, 10.00"
+              - button "Hapus" [ref=f3e86]:
+                - generic [aria-hidden] [ref=f3e87]: delete
+                - text: Hapus
+            - paragraph [ref=f3e88]: Buat program yang mengimplementasikan merge sort dan binary search, sertakan analisis kompleksitasnya.
+            - generic [ref=f3e89]:
+              - generic [ref=f3e90]: "Status saya:"
+              - button "Belum" [ref=f3e92]
+              - button "Progres" [ref=f3e94]
+              - button "Selesai" [ref=f3e96]
+            - group [ref=f3e97]:
+              - generic "Edit tugas" [ref=f3e98] [cursor=pointer]
+              - option "Algoritma dan Pemrograman" [selected]
+              - option "Arsitektur dan Organisasi Komputer"
+              - option "Bahasa Indonesia"
+              - option "Desain Grafis dan Multimedia"
+              - option "Etika Profesi & K3"
+              - option "Matematika Diskrit"
+              - option "Pengantar Sistem Informasi"
+              - option "Sistem Basis Data"
+              - option "Sistem Operasi"
+          - generic [ref=f3e99]:
+            - generic [ref=f3e100]:
+              - generic [ref=f3e101]:
+                - generic [ref=f3e102]:
+                  - generic [ref=f3e103]: Sistem Basis Data
+                  - generic [ref=f3e104]: 8 hari lagi
+                  - generic [ref=f3e105]: Belum
+                - heading "ERD & Normalisasi 3NF Sistem Akademik" [level=2] [ref=f3e106]
+                - paragraph [ref=f3e107]: "Kumpul di: Google Classroom · Deadline 11 Des 2026, 16.59"
+              - button "Hapus" [ref=f3e109]:
+                - generic [aria-hidden] [ref=f3e110]: delete
+                - text: Hapus
+            - paragraph [ref=f3e111]: Rancang ERD untuk kasus sistem akademik, normalisasi hingga 3NF, lalu kumpulkan berkas PDF dan SQL.
+            - generic [ref=f3e112]:
+              - generic [ref=f3e113]: "Status saya:"
+              - button "Belum" [ref=f3e115]
+              - button "Progres" [ref=f3e117]
+              - button "Selesai" [ref=f3e119]
+            - group [ref=f3e120]:
+              - generic "Edit tugas" [ref=f3e121] [cursor=pointer]
+              - option "Algoritma dan Pemrograman"
+              - option "Arsitektur dan Organisasi Komputer"
+              - option "Bahasa Indonesia"
+              - option "Desain Grafis dan Multimedia"
+              - option "Etika Profesi & K3"
+              - option "Matematika Diskrit"
+              - option "Pengantar Sistem Informasi"
+              - option "Sistem Basis Data" [selected]
+              - option "Sistem Operasi"
+          - generic [ref=f3e122]:
+            - generic [ref=f3e123]:
+              - generic [ref=f3e124]:
+                - generic [ref=f3e125]:
+                  - generic [ref=f3e126]: Arsitektur dan Organisasi Komputer
+                  - generic [ref=f3e127]: 11 hari lagi
+                  - generic [ref=f3e128]: Belum
+                - heading "Resume Arsitektur Set Instruksi" [level=2] [ref=f3e129]
+                - paragraph [ref=f3e130]: "Kumpul di: Google Classroom · Deadline 14 Des 2026, 16.59"
+              - button "Hapus" [ref=f3e132]:
+                - generic [aria-hidden] [ref=f3e133]: delete
+                - text: Hapus
+            - paragraph [ref=f3e134]: Rangkum perbedaan RISC dan CISC beserta contoh penerapannya pada prosesor modern.
+            - generic [ref=f3e135]:
+              - generic [ref=f3e136]: "Status saya:"
+              - button "Belum" [ref=f3e138]
+              - button "Progres" [ref=f3e140]
+              - button "Selesai" [ref=f3e142]
+            - group [ref=f3e143]:
+              - generic "Edit tugas" [ref=f3e144] [cursor=pointer]
+              - option "Algoritma dan Pemrograman"
+              - option "Arsitektur dan Organisasi Komputer" [selected]
+              - option "Bahasa Indonesia"
+              - option "Desain Grafis dan Multimedia"
+              - option "Etika Profesi & K3"
+              - option "Matematika Diskrit"
+              - option "Pengantar Sistem Informasi"
+              - option "Sistem Basis Data"
+              - option "Sistem Operasi"
+          - generic [ref=f3e145]:
+            - generic [ref=f3e146]:
+              - generic [ref=f3e147]:
+                - generic [ref=f3e148]:
+                  - generic [ref=f3e149]: Etika Profesi & K3
+                  - generic [ref=f3e150]: 15 hari lagi
+                  - generic [ref=f3e151]: Belum
+                - heading "Analisis Studi Kasus Etika Profesi" [level=2] [ref=f3e152]
+                - paragraph [ref=f3e153]: "Kumpul di: Google Classroom · Deadline 18 Des 2026, 16.59"
+              - button "Hapus" [ref=f3e155]:
+                - generic [aria-hidden] [ref=f3e156]: delete
+                - text: Hapus
+            - paragraph [ref=f3e157]: Pilih satu kasus pelanggaran etika di bidang TI, analisis dampak dan langkah pencegahannya.
+            - generic [ref=f3e158]:
+              - generic [ref=f3e159]: "Status saya:"
+              - button "Belum" [ref=f3e161]
+              - button "Progres" [ref=f3e163]
+              - button "Selesai" [ref=f3e165]
+            - group [ref=f3e166]:
+              - generic "Edit tugas" [ref=f3e167] [cursor=pointer]
+              - option "Algoritma dan Pemrograman"
+              - option "Arsitektur dan Organisasi Komputer"
+              - option "Bahasa Indonesia"
+              - option "Desain Grafis dan Multimedia"
+              - option "Etika Profesi & K3" [selected]
+              - option "Matematika Diskrit"
+              - option "Pengantar Sistem Informasi"
+              - option "Sistem Basis Data"
+              - option "Sistem Operasi"
+  - alert [ref=f3e168]

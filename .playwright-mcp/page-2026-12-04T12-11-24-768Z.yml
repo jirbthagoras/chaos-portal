@@ -1,0 +1,759 @@
+- generic [ref=f5e2]:
+  - complementary [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - link "TI-1C Class Portal TRK // 2026" [ref=f5e5] [cursor=pointer]:
+        - /url: /dashboard
+        - generic [ref=f5e6]: TI-1C
+        - generic [ref=f5e7]: Class Portal
+        - generic [ref=f5e8]: TRK // 2026
+      - navigation [ref=f5e10]:
+        - link "Ringkasan" [ref=f5e11] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [aria-hidden] [ref=f5e12]: dashboard
+          - text: Ringkasan
+        - link "Pengumuman" [ref=f5e13] [cursor=pointer]:
+          - /url: /dashboard/pengumuman
+          - generic [aria-hidden] [ref=f5e14]: campaign
+          - text: Pengumuman
+        - link "Tugas" [ref=f5e15] [cursor=pointer]:
+          - /url: /dashboard/tugas
+          - generic [aria-hidden] [ref=f5e16]: task_alt
+          - text: Tugas
+        - link "Mata Kuliah" [ref=f5e17] [cursor=pointer]:
+          - /url: /dashboard/matkul
+          - generic [aria-hidden] [ref=f5e18]: menu_book
+          - text: Mata Kuliah
+        - link "Kas Kelas" [ref=f5e19] [cursor=pointer]:
+          - /url: /dashboard/kas
+          - generic [aria-hidden] [ref=f5e20]: payments
+          - text: Kas Kelas
+        - link "Jadwal" [ref=f5e21] [cursor=pointer]:
+          - /url: /dashboard/jadwal
+          - generic [aria-hidden] [ref=f5e22]: calendar_month
+          - text: Jadwal
+        - link "Admin" [ref=f5e23] [cursor=pointer]:
+          - /url: /dashboard/admin
+          - generic [aria-hidden] [ref=f5e24]: admin_panel_settings
+          - text: Admin
+    - generic [ref=f5e25]:
+      - generic [ref=f5e26]:
+        - paragraph [ref=f5e27]: FAUZAN
+        - paragraph [ref=f5e28]: ketua · Master Architect
+      - link "Ganti Password" [ref=f5e29] [cursor=pointer]:
+        - /url: /ganti-password
+        - generic [aria-hidden] [ref=f5e30]: lock
+        - text: Ganti Password
+      - button "Keluar" [ref=f5e32]:
+        - generic [aria-hidden] [ref=f5e33]: logout
+        - text: Keluar
+  - main [ref=f5e35]:
+    - generic [ref=f5e36]:
+      - generic [ref=f5e37]:
+        - generic [ref=f5e38]:
+          - generic [ref=f5e39]: FINANCE // KAS
+          - heading "Kas Kelas" [level=1] [ref=f5e40]
+          - paragraph [ref=f5e41]: Iuran Rp 5.000 setiap Senin. Transparan untuk seluruh anggota.
+        - generic [ref=f5e42]: 4 pekan tercatat
+      - generic [ref=f5e44]:
+        - article [ref=f5e45]:
+          - generic [ref=f5e46]: Saldo
+          - generic [ref=f5e47]: Rp 20.000
+        - article [ref=f5e48]:
+          - generic [ref=f5e49]: Pemasukan
+          - generic [ref=f5e50]: Rp 75.000
+        - article [ref=f5e51]:
+          - generic [ref=f5e52]: Pengeluaran
+          - generic [ref=f5e53]: Rp 55.000
+        - article [ref=f5e54]:
+          - generic [ref=f5e55]: Pembayaran
+          - generic [ref=f5e56]: "15"
+          - generic [ref=f5e57]: dari 100 slot
+      - generic [ref=f5e58]:
+        - generic [ref=f5e59]:
+          - generic [ref=f5e60]:
+            - generic [ref=f5e61]: "Legenda:"
+            - generic [ref=f5e62]: Cash
+            - generic [ref=f5e64]: Transfer
+            - generic [ref=f5e66]: Belum
+          - generic [ref=f5e68]:
+            - textbox [ref=f5e69]
+            - button "Tambah Pekan" [ref=f5e70]:
+              - generic [aria-hidden] [ref=f5e71]: add
+              - text: Tambah Pekan
+        - table [ref=f5e73]:
+          - rowgroup [ref=f5e74]:
+            - row [ref=f5e75]:
+              - columnheader "Mahasiswa" [ref=f5e76]
+              - columnheader "Senin 07/12" [ref=f5e77]
+              - columnheader "Senin 14/12" [ref=f5e78]
+              - columnheader "Senin 21/12" [ref=f5e79]
+              - columnheader "Senin 28/12" [ref=f5e80]
+          - rowgroup [ref=f5e81]:
+            - row [ref=f5e82]:
+              - cell "ALEXA 4.33.26.2.01" [ref=f5e83]:
+                - text: ALEXA
+                - generic [ref=f5e84]: 4.33.26.2.01
+              - cell [ref=f5e85]:
+                - combobox "Status pembayaran kas" [ref=f5e87] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e88]:
+                - combobox "Status pembayaran kas" [ref=f5e90] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e91]:
+                - combobox "Status pembayaran kas" [ref=f5e93] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e94]:
+                - combobox "Status pembayaran kas" [ref=f5e96] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e97]:
+              - cell "ARDAN 4.33.26.2.02" [ref=f5e98]:
+                - text: ARDAN
+                - generic [ref=f5e99]: 4.33.26.2.02
+              - cell [ref=f5e100]:
+                - combobox "Status pembayaran kas" [ref=f5e102] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e103]:
+                - combobox "Status pembayaran kas" [ref=f5e105] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e106]:
+                - combobox "Status pembayaran kas" [ref=f5e108] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e109]:
+                - combobox "Status pembayaran kas" [ref=f5e111] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e112]:
+              - cell "ARKHAN 4.33.26.2.03" [ref=f5e113]:
+                - text: ARKHAN
+                - generic [ref=f5e114]: 4.33.26.2.03
+              - cell [ref=f5e115]:
+                - combobox "Status pembayaran kas" [ref=f5e117] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e118]:
+                - combobox "Status pembayaran kas" [ref=f5e120] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e121]:
+                - combobox "Status pembayaran kas" [ref=f5e123] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e124]:
+                - combobox "Status pembayaran kas" [ref=f5e126] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e127]:
+              - cell "BAGAS 4.33.26.2.04" [ref=f5e128]:
+                - text: BAGAS
+                - generic [ref=f5e129]: 4.33.26.2.04
+              - cell [ref=f5e130]:
+                - combobox "Status pembayaran kas" [ref=f5e132] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e133]:
+                - combobox "Status pembayaran kas" [ref=f5e135] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e136]:
+                - combobox "Status pembayaran kas" [ref=f5e138] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e139]:
+                - combobox "Status pembayaran kas" [ref=f5e141] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e142]:
+              - cell "CIVILIA 4.33.26.2.05" [ref=f5e143]:
+                - text: CIVILIA
+                - generic [ref=f5e144]: 4.33.26.2.05
+              - cell [ref=f5e145]:
+                - combobox "Status pembayaran kas" [ref=f5e147] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e148]:
+                - combobox "Status pembayaran kas" [ref=f5e150] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e151]:
+                - combobox "Status pembayaran kas" [ref=f5e153] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e154]:
+                - combobox "Status pembayaran kas" [ref=f5e156] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e157]:
+              - cell "DAMAR 4.33.26.2.06" [ref=f5e158]:
+                - text: DAMAR
+                - generic [ref=f5e159]: 4.33.26.2.06
+              - cell [ref=f5e160]:
+                - combobox "Status pembayaran kas" [ref=f5e162] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e163]:
+                - combobox "Status pembayaran kas" [ref=f5e165] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e166]:
+                - combobox "Status pembayaran kas" [ref=f5e168] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e169]:
+                - combobox "Status pembayaran kas" [ref=f5e171] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e172]:
+              - cell "DIMAS 4.33.26.2.07" [ref=f5e173]:
+                - text: DIMAS
+                - generic [ref=f5e174]: 4.33.26.2.07
+              - cell [ref=f5e175]:
+                - combobox "Status pembayaran kas" [ref=f5e177] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e178]:
+                - combobox "Status pembayaran kas" [ref=f5e180] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e181]:
+                - combobox "Status pembayaran kas" [ref=f5e183] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e184]:
+                - combobox "Status pembayaran kas" [ref=f5e186] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e187]:
+              - cell "FAHRI 4.33.26.2.08" [ref=f5e188]:
+                - text: FAHRI
+                - generic [ref=f5e189]: 4.33.26.2.08
+              - cell [ref=f5e190]:
+                - combobox "Status pembayaran kas" [ref=f5e192] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e193]:
+                - combobox "Status pembayaran kas" [ref=f5e195] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e196]:
+                - combobox "Status pembayaran kas" [ref=f5e198] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e199]:
+                - combobox "Status pembayaran kas" [ref=f5e201] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e202]:
+              - cell "FERNANDO 4.33.26.2.09" [ref=f5e203]:
+                - text: FERNANDO
+                - generic [ref=f5e204]: 4.33.26.2.09
+              - cell [ref=f5e205]:
+                - combobox "Status pembayaran kas" [ref=f5e207] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e208]:
+                - combobox "Status pembayaran kas" [ref=f5e210] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e211]:
+                - combobox "Status pembayaran kas" [ref=f5e213] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e214]:
+                - combobox "Status pembayaran kas" [ref=f5e216] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e217]:
+              - cell "FATAH 4.33.26.2.10" [ref=f5e218]:
+                - text: FATAH
+                - generic [ref=f5e219]: 4.33.26.2.10
+              - cell [ref=f5e220]:
+                - combobox "Status pembayaran kas" [ref=f5e222] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e223]:
+                - combobox "Status pembayaran kas" [ref=f5e225] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e226]:
+                - combobox "Status pembayaran kas" [ref=f5e228] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e229]:
+                - combobox "Status pembayaran kas" [ref=f5e231] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e232]:
+              - cell "HUSEN 4.33.26.2.11" [ref=f5e233]:
+                - text: HUSEN
+                - generic [ref=f5e234]: 4.33.26.2.11
+              - cell [ref=f5e235]:
+                - combobox "Status pembayaran kas" [ref=f5e237] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e238]:
+                - combobox "Status pembayaran kas" [ref=f5e240] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e241]:
+                - combobox "Status pembayaran kas" [ref=f5e243] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e244]:
+                - combobox "Status pembayaran kas" [ref=f5e246] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e247]:
+              - cell "INAYAH 4.33.26.2.12" [ref=f5e248]:
+                - text: INAYAH
+                - generic [ref=f5e249]: 4.33.26.2.12
+              - cell [ref=f5e250]:
+                - combobox "Status pembayaran kas" [ref=f5e252] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e253]:
+                - combobox "Status pembayaran kas" [ref=f5e255] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e256]:
+                - combobox "Status pembayaran kas" [ref=f5e258] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e259]:
+                - combobox "Status pembayaran kas" [ref=f5e261] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e262]:
+              - cell "JABRIEL 4.33.26.2.13" [ref=f5e263]:
+                - text: JABRIEL
+                - generic [ref=f5e264]: 4.33.26.2.13
+              - cell [ref=f5e265]:
+                - combobox "Status pembayaran kas" [ref=f5e267] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e268]:
+                - combobox "Status pembayaran kas" [ref=f5e270] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e271]:
+                - combobox "Status pembayaran kas" [ref=f5e273] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e274]:
+                - combobox "Status pembayaran kas" [ref=f5e276] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e277]:
+              - cell "FAUZAN 4.33.26.2.14" [ref=f5e278]:
+                - text: FAUZAN
+                - generic [ref=f5e279]: 4.33.26.2.14
+              - cell [ref=f5e280]:
+                - combobox "Status pembayaran kas" [ref=f5e282] [cursor=pointer]:
+                  - option "–"
+                  - option "C"
+                  - option "T" [selected]
+              - cell [ref=f5e283]:
+                - combobox "Status pembayaran kas" [ref=f5e285] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e286]:
+                - combobox "Status pembayaran kas" [ref=f5e288] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e289]:
+                - combobox "Status pembayaran kas" [ref=f5e291] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e292]:
+              - cell "NADZIF 4.33.26.2.15" [ref=f5e293]:
+                - text: NADZIF
+                - generic [ref=f5e294]: 4.33.26.2.15
+              - cell [ref=f5e295]:
+                - combobox "Status pembayaran kas" [ref=f5e297] [cursor=pointer]:
+                  - option "–"
+                  - option "C" [selected]
+                  - option "T"
+              - cell [ref=f5e298]:
+                - combobox "Status pembayaran kas" [ref=f5e300] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e301]:
+                - combobox "Status pembayaran kas" [ref=f5e303] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e304]:
+                - combobox "Status pembayaran kas" [ref=f5e306] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e307]:
+              - cell "RAIHAN 4.33.26.2.16" [ref=f5e308]:
+                - text: RAIHAN
+                - generic [ref=f5e309]: 4.33.26.2.16
+              - cell [ref=f5e310]:
+                - combobox "Status pembayaran kas" [ref=f5e312] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e313]:
+                - combobox "Status pembayaran kas" [ref=f5e315] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e316]:
+                - combobox "Status pembayaran kas" [ref=f5e318] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e319]:
+                - combobox "Status pembayaran kas" [ref=f5e321] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e322]:
+              - cell "CALLYSTA 4.33.26.2.17" [ref=f5e323]:
+                - text: CALLYSTA
+                - generic [ref=f5e324]: 4.33.26.2.17
+              - cell [ref=f5e325]:
+                - combobox "Status pembayaran kas" [ref=f5e327] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e328]:
+                - combobox "Status pembayaran kas" [ref=f5e330] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e331]:
+                - combobox "Status pembayaran kas" [ref=f5e333] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e334]:
+                - combobox "Status pembayaran kas" [ref=f5e336] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e337]:
+              - cell "NADYA 4.33.26.2.18" [ref=f5e338]:
+                - text: NADYA
+                - generic [ref=f5e339]: 4.33.26.2.18
+              - cell [ref=f5e340]:
+                - combobox "Status pembayaran kas" [ref=f5e342] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e343]:
+                - combobox "Status pembayaran kas" [ref=f5e345] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e346]:
+                - combobox "Status pembayaran kas" [ref=f5e348] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e349]:
+                - combobox "Status pembayaran kas" [ref=f5e351] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e352]:
+              - cell "NAJWA 4.33.26.2.19" [ref=f5e353]:
+                - text: NAJWA
+                - generic [ref=f5e354]: 4.33.26.2.19
+              - cell [ref=f5e355]:
+                - combobox "Status pembayaran kas" [ref=f5e357] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e358]:
+                - combobox "Status pembayaran kas" [ref=f5e360] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e361]:
+                - combobox "Status pembayaran kas" [ref=f5e363] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e364]:
+                - combobox "Status pembayaran kas" [ref=f5e366] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e367]:
+              - cell "NIKITA 4.33.26.2.20" [ref=f5e368]:
+                - text: NIKITA
+                - generic [ref=f5e369]: 4.33.26.2.20
+              - cell [ref=f5e370]:
+                - combobox "Status pembayaran kas" [ref=f5e372] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e373]:
+                - combobox "Status pembayaran kas" [ref=f5e375] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e376]:
+                - combobox "Status pembayaran kas" [ref=f5e378] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e379]:
+                - combobox "Status pembayaran kas" [ref=f5e381] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e382]:
+              - cell "RAFI 4.33.26.2.21" [ref=f5e383]:
+                - text: RAFI
+                - generic [ref=f5e384]: 4.33.26.2.21
+              - cell [ref=f5e385]:
+                - combobox "Status pembayaran kas" [ref=f5e387] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e388]:
+                - combobox "Status pembayaran kas" [ref=f5e390] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e391]:
+                - combobox "Status pembayaran kas" [ref=f5e393] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e394]:
+                - combobox "Status pembayaran kas" [ref=f5e396] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e397]:
+              - cell "FADHEL 4.33.26.2.22" [ref=f5e398]:
+                - text: FADHEL
+                - generic [ref=f5e399]: 4.33.26.2.22
+              - cell [ref=f5e400]:
+                - combobox "Status pembayaran kas" [ref=f5e402] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e403]:
+                - combobox "Status pembayaran kas" [ref=f5e405] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e406]:
+                - combobox "Status pembayaran kas" [ref=f5e408] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e409]:
+                - combobox "Status pembayaran kas" [ref=f5e411] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e412]:
+              - cell "DANDI 4.33.26.2.23" [ref=f5e413]:
+                - text: DANDI
+                - generic [ref=f5e414]: 4.33.26.2.23
+              - cell [ref=f5e415]:
+                - combobox "Status pembayaran kas" [ref=f5e417] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e418]:
+                - combobox "Status pembayaran kas" [ref=f5e420] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e421]:
+                - combobox "Status pembayaran kas" [ref=f5e423] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e424]:
+                - combobox "Status pembayaran kas" [ref=f5e426] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e427]:
+              - cell "WILDAN 4.33.26.2.24" [ref=f5e428]:
+                - text: WILDAN
+                - generic [ref=f5e429]: 4.33.26.2.24
+              - cell [ref=f5e430]:
+                - combobox "Status pembayaran kas" [ref=f5e432] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e433]:
+                - combobox "Status pembayaran kas" [ref=f5e435] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e436]:
+                - combobox "Status pembayaran kas" [ref=f5e438] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e439]:
+                - combobox "Status pembayaran kas" [ref=f5e441] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+            - row [ref=f5e442]:
+              - cell "REZA 4.33.26.2.25" [ref=f5e443]:
+                - text: REZA
+                - generic [ref=f5e444]: 4.33.26.2.25
+              - cell [ref=f5e445]:
+                - combobox "Status pembayaran kas" [ref=f5e447] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e448]:
+                - combobox "Status pembayaran kas" [ref=f5e450] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e451]:
+                - combobox "Status pembayaran kas" [ref=f5e453] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+              - cell [ref=f5e454]:
+                - combobox "Status pembayaran kas" [ref=f5e456] [cursor=pointer]:
+                  - option "–" [selected]
+                  - option "C"
+                  - option "T"
+      - generic [ref=f5e457]:
+        - generic [ref=f5e458]:
+          - generic [ref=f5e459]:
+            - heading "Catat Pengeluaran" [level=2] [ref=f5e460]
+            - generic [aria-hidden] [ref=f5e461]: receipt_long
+          - generic [ref=f5e462]:
+            - generic [ref=f5e463]:
+              - generic [ref=f5e464]:
+                - generic [ref=f5e465]: Tanggal
+                - textbox "Tanggal" [ref=f5e466]
+              - generic [ref=f5e467]:
+                - generic [ref=f5e468]: Kategori
+                - combobox "Kategori" [ref=f5e469]:
+                  - option "Operasional Kelas" [selected]
+                  - option "Akademik"
+                  - option "Sosial"
+                  - option "Lainnya"
+            - generic [ref=f5e470]:
+              - generic [ref=f5e471]: Keterangan
+              - textbox "Keterangan" [ref=f5e472]:
+                - /placeholder: "Contoh: Beli spidol kelas"
+            - generic [ref=f5e473]:
+              - generic [ref=f5e474]: Nominal (Rp)
+              - spinbutton "Nominal (Rp)" [ref=f5e475]
+            - button "Simpan Pengeluaran" [ref=f5e476]:
+              - generic [aria-hidden] [ref=f5e477]: add
+              - text: Simpan Pengeluaran
+        - generic [ref=f5e478]:
+          - generic [ref=f5e480]:
+            - generic [ref=f5e481]: EXPENSES
+            - heading "Riwayat Pengeluaran" [level=1] [ref=f5e482]
+          - generic [ref=f5e483]:
+            - generic [ref=f5e484]:
+              - generic [ref=f5e485]:
+                - generic [ref=f5e486]:
+                  - generic [ref=f5e487]:
+                    - generic [ref=f5e488]: AKADEMIK
+                    - generic [ref=f5e489]: 04 Des 2026 · NIKITA
+                  - generic [ref=f5e490]: Print Modul Praktikum SBD
+                - generic [ref=f5e491]:
+                  - generic [ref=f5e492]: Rp 20.000
+                  - button [ref=f5e494]:
+                    - generic [aria-hidden] [ref=f5e495]: delete
+              - group [ref=f5e496]:
+                - generic "Edit" [ref=f5e497] [cursor=pointer]
+                - option "Operasional Kelas"
+                - option "Akademik"
+                - option "Sosial"
+                - option "Lainnya"
+                - option "AKADEMIK" [selected]
+            - generic [ref=f5e498]:
+              - generic [ref=f5e499]:
+                - generic [ref=f5e500]:
+                  - generic [ref=f5e501]:
+                    - generic [ref=f5e502]: ATK
+                    - generic [ref=f5e503]: 02 Des 2026 · ALEXA
+                  - generic [ref=f5e504]: Spidol Whiteboard & Penghapus Lab
+                - generic [ref=f5e505]:
+                  - generic [ref=f5e506]: Rp 35.000
+                  - button [ref=f5e508]:
+                    - generic [aria-hidden] [ref=f5e509]: delete
+              - group [ref=f5e510]:
+                - generic "Edit" [ref=f5e511] [cursor=pointer]
+                - option "Operasional Kelas"
+                - option "Akademik"
+                - option "Sosial"
+                - option "Lainnya"
+                - option "ATK" [selected]

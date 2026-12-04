@@ -1,0 +1,157 @@
+- generic [active] [ref=f1e1]:
+  - alert [ref=f1e51]: Halo, FAUZAN
+  - generic [ref=f1e52]:
+    - complementary [ref=f1e53]:
+      - generic [ref=f1e54]:
+        - link "TI-1C Class Portal TRK // 2026" [ref=f1e55] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=f1e56]: TI-1C
+          - generic [ref=f1e57]: Class Portal
+          - generic [ref=f1e58]: TRK // 2026
+        - navigation [ref=f1e60]:
+          - link "Ringkasan" [ref=f1e61] [cursor=pointer]:
+            - /url: /dashboard
+            - generic [aria-hidden] [ref=f1e62]: dashboard
+            - text: Ringkasan
+          - link "Pengumuman" [ref=f1e63] [cursor=pointer]:
+            - /url: /dashboard/pengumuman
+            - generic [aria-hidden] [ref=f1e64]: campaign
+            - text: Pengumuman
+          - link "Tugas" [ref=f1e65] [cursor=pointer]:
+            - /url: /dashboard/tugas
+            - generic [aria-hidden] [ref=f1e66]: task_alt
+            - text: Tugas
+          - link "Mata Kuliah" [ref=f1e67] [cursor=pointer]:
+            - /url: /dashboard/matkul
+            - generic [aria-hidden] [ref=f1e68]: menu_book
+            - text: Mata Kuliah
+          - link "Kas Kelas" [ref=f1e69] [cursor=pointer]:
+            - /url: /dashboard/kas
+            - generic [aria-hidden] [ref=f1e70]: payments
+            - text: Kas Kelas
+          - link "Jadwal" [ref=f1e71] [cursor=pointer]:
+            - /url: /dashboard/jadwal
+            - generic [aria-hidden] [ref=f1e72]: calendar_month
+            - text: Jadwal
+          - link "Admin" [ref=f1e73] [cursor=pointer]:
+            - /url: /dashboard/admin
+            - generic [aria-hidden] [ref=f1e74]: admin_panel_settings
+            - text: Admin
+      - generic [ref=f1e75]:
+        - generic [ref=f1e76]:
+          - paragraph [ref=f1e77]: FAUZAN
+          - paragraph [ref=f1e78]: ketua · Master Architect
+        - link "Ganti Password" [ref=f1e79] [cursor=pointer]:
+          - /url: /ganti-password
+          - generic [aria-hidden] [ref=f1e80]: lock
+          - text: Ganti Password
+        - button "Keluar" [ref=f1e82]:
+          - generic [aria-hidden] [ref=f1e83]: logout
+          - text: Keluar
+    - main [ref=f1e85]:
+      - generic [ref=f1e86]:
+        - generic [ref=f1e87]:
+          - generic [ref=f1e88]:
+            - generic [ref=f1e89]: Ketua
+            - heading "Halo, FAUZAN" [level=1] [ref=f1e90]
+            - paragraph [ref=f1e91]: Ringkasan kelas TI-1C hari Jumat, 04 Des 2026. Pantau tenggat, pengumuman, dan kas dalam satu layar.
+          - generic [ref=f1e92]:
+            - paragraph [ref=f1e93]: Tier Struktur
+            - paragraph [ref=f1e94]: Master Architect
+        - generic [ref=f1e95]:
+          - article [ref=f1e96]:
+            - generic [ref=f1e97]: Tugas Aktif
+            - generic [ref=f1e98]: "4"
+            - generic [ref=f1e99]: dari 4 total tugas
+          - article [ref=f1e100]:
+            - generic [ref=f1e101]: Saldo Kas
+            - generic [ref=f1e102]: Rp 20K
+            - generic [ref=f1e103]: 15 pembayaran lunas
+          - article [ref=f1e104]:
+            - generic [ref=f1e105]: Pengumuman
+            - generic [ref=f1e106]: "2"
+            - generic [ref=f1e107]: 1 di-pin
+          - article [ref=f1e108]:
+            - generic [ref=f1e109]: Jadwal Hari Ini
+            - generic [ref=f1e110]: "3"
+            - generic [ref=f1e111]: Jumat
+        - generic [ref=f1e112]:
+          - generic [ref=f1e113]:
+            - generic [ref=f1e114]:
+              - generic [ref=f1e115]:
+                - generic [ref=f1e116]: DEADLINE RADAR
+                - heading "Tugas Terdekat" [level=1] [ref=f1e117]
+              - link "Semua Tugas" [ref=f1e119] [cursor=pointer]:
+                - /url: /dashboard/tugas
+            - generic [ref=f1e120]:
+              - generic [ref=f1e121]:
+                - generic [ref=f1e122]:
+                  - generic [ref=f1e123]: Algoritma dan Pemrograman
+                  - generic [ref=f1e124]: Implementasi Sorting & Searching
+                  - generic [ref=f1e125]: EL | MST-305 / Google Drive · 09 Des 2026, 10.00
+                - generic [ref=f1e126]: 5 hari lagi
+              - generic [ref=f1e127]:
+                - generic [ref=f1e128]:
+                  - generic [ref=f1e129]: Sistem Basis Data
+                  - generic [ref=f1e130]: ERD & Normalisasi 3NF Sistem Akademik
+                  - generic [ref=f1e131]: Google Classroom · 11 Des 2026, 16.59
+                - generic [ref=f1e132]: 8 hari lagi
+              - generic [ref=f1e133]:
+                - generic [ref=f1e134]:
+                  - generic [ref=f1e135]: Arsitektur dan Organisasi Komputer
+                  - generic [ref=f1e136]: Resume Arsitektur Set Instruksi
+                  - generic [ref=f1e137]: Google Classroom · 14 Des 2026, 16.59
+                - generic [ref=f1e138]: 11 hari lagi
+              - generic [ref=f1e139]:
+                - generic [ref=f1e140]:
+                  - generic [ref=f1e141]: Etika Profesi & K3
+                  - generic [ref=f1e142]: Analisis Studi Kasus Etika Profesi
+                  - generic [ref=f1e143]: Google Classroom · 18 Des 2026, 16.59
+                - generic [ref=f1e144]: 15 hari lagi
+          - generic [ref=f1e145]:
+            - generic [ref=f1e146]:
+              - generic [ref=f1e147]:
+                - generic [ref=f1e148]: BROADCAST
+                - heading "Pengumuman Terbaru" [level=1] [ref=f1e149]
+              - link "Buka Forum" [ref=f1e151] [cursor=pointer]:
+                - /url: /dashboard/pengumuman
+            - link "PINNED 04/12 Jadwal Ujian Praktikum Sistem Basis Data & Pengumpulan ERD Teman-teman TI-1C, pastikan file ERD final (.pdf & .sql) sudah diunggah ke Google Classroom sebelum Jumat pukul 23:59 WIB. Lab dibuka mulai pukul 13:00 untuk sesi konsultasi." [ref=f1e153] [cursor=pointer]:
+              - /url: /dashboard/pengumuman
+              - generic [ref=f1e154]:
+                - generic [ref=f1e155]:
+                  - generic [ref=f1e156]: PINNED
+                  - generic [ref=f1e157]: 04/12
+                - generic [ref=f1e158]: Jadwal Ujian Praktikum Sistem Basis Data & Pengumpulan ERD
+                - generic [ref=f1e159]: Teman-teman TI-1C, pastikan file ERD final (.pdf & .sql) sudah diunggah ke Google Classroom sebelum Jumat pukul 23:59 WIB. Lab dibuka mulai pukul 13:00 untuk sesi konsultasi.
+        - generic [ref=f1e160]:
+          - generic [ref=f1e161]:
+            - generic [ref=f1e162]:
+              - generic [ref=f1e163]: TODAY // SCHEDULE
+              - heading "Jadwal Jumat" [level=1] [ref=f1e164]
+            - link "Jadwal Penuh" [ref=f1e166] [cursor=pointer]:
+              - /url: /dashboard/jadwal
+          - generic [ref=f1e167]:
+            - generic [ref=f1e168]:
+              - generic [ref=f1e169]:
+                - generic [ref=f1e170]: 07:00
+                - generic [ref=f1e171]: 08:30
+              - generic [ref=f1e172]:
+                - generic [ref=f1e173]: Matematika Diskrit
+                - generic [ref=f1e174]: GKT-804 · reguler
+              - generic [aria-hidden] [ref=f1e175]: chevron_right
+            - generic [ref=f1e176]:
+              - generic [ref=f1e177]:
+                - generic [ref=f1e178]: 08:30
+                - generic [ref=f1e179]: 11:50
+              - generic [ref=f1e180]:
+                - generic [ref=f1e181]: Sistem Operasi
+                - generic [ref=f1e182]: RPL | TI-01 (Online) · reguler
+              - generic [aria-hidden] [ref=f1e183]: chevron_right
+            - generic [ref=f1e184]:
+              - generic [ref=f1e185]:
+                - generic [ref=f1e186]: 13:15
+                - generic [ref=f1e187]: 18:15
+              - generic [ref=f1e188]:
+                - generic [ref=f1e189]: Sistem Basis Data
+                - generic [ref=f1e190]: GKT-803 · reguler
+              - generic [aria-hidden] [ref=f1e191]: chevron_right

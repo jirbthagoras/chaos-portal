@@ -1,0 +1,683 @@
+- generic [ref=f4e2]:
+  - complementary [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - link "TI-1C Class Portal TRK // 2026" [ref=f4e5] [cursor=pointer]:
+        - /url: /dashboard
+        - generic [ref=f4e6]: TI-1C
+        - generic [ref=f4e7]: Class Portal
+        - generic [ref=f4e8]: TRK // 2026
+      - navigation [ref=f4e10]:
+        - link "Ringkasan" [ref=f4e11] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [aria-hidden] [ref=f4e12]: dashboard
+          - text: Ringkasan
+        - link "Pengumuman" [ref=f4e13] [cursor=pointer]:
+          - /url: /dashboard/pengumuman
+          - generic [aria-hidden] [ref=f4e14]: campaign
+          - text: Pengumuman
+        - link "Tugas" [ref=f4e15] [cursor=pointer]:
+          - /url: /dashboard/tugas
+          - generic [aria-hidden] [ref=f4e16]: task_alt
+          - text: Tugas
+        - link "Mata Kuliah" [ref=f4e17] [cursor=pointer]:
+          - /url: /dashboard/matkul
+          - generic [aria-hidden] [ref=f4e18]: menu_book
+          - text: Mata Kuliah
+        - link "Kas Kelas" [ref=f4e19] [cursor=pointer]:
+          - /url: /dashboard/kas
+          - generic [aria-hidden] [ref=f4e20]: payments
+          - text: Kas Kelas
+        - link "Jadwal" [ref=f4e21] [cursor=pointer]:
+          - /url: /dashboard/jadwal
+          - generic [aria-hidden] [ref=f4e22]: calendar_month
+          - text: Jadwal
+        - link "Admin" [ref=f4e23] [cursor=pointer]:
+          - /url: /dashboard/admin
+          - generic [aria-hidden] [ref=f4e24]: admin_panel_settings
+          - text: Admin
+    - generic [ref=f4e25]:
+      - generic [ref=f4e26]:
+        - paragraph [ref=f4e27]: FAUZAN
+        - paragraph [ref=f4e28]: ketua · Master Architect
+      - link "Ganti Password" [ref=f4e29] [cursor=pointer]:
+        - /url: /ganti-password
+        - generic [aria-hidden] [ref=f4e30]: lock
+        - text: Ganti Password
+      - button "Keluar" [ref=f4e32]:
+        - generic [aria-hidden] [ref=f4e33]: logout
+        - text: Keluar
+  - main [ref=f4e35]:
+    - generic [ref=f4e36]:
+      - generic [ref=f4e37]:
+        - generic [ref=f4e38]:
+          - generic [ref=f4e39]: ADMIN // CONTROL PANEL
+          - heading "Manajemen Master" [level=1] [ref=f4e40]
+          - paragraph [ref=f4e41]: Kelola role, tier struktur, dan password seluruh anggota. Akses terbatas Ketua & Wakil.
+        - button "Reset Seed" [ref=f4e44]:
+          - generic [aria-hidden] [ref=f4e45]: restart_alt
+          - text: Reset Seed
+      - generic [ref=f4e46]:
+        - article [ref=f4e47]:
+          - generic [ref=f4e48]: Mahasiswa
+          - generic [ref=f4e49]: "25"
+        - article [ref=f4e50]:
+          - generic [ref=f4e51]: Wajib Ganti Password
+          - generic [ref=f4e52]: "24"
+        - article [ref=f4e53]:
+          - generic [ref=f4e54]: Mata Kuliah
+          - generic [ref=f4e55]: "9"
+      - table [ref=f4e57]:
+        - rowgroup [ref=f4e58]:
+          - row [ref=f4e59]:
+            - columnheader "No" [ref=f4e60]
+            - columnheader "Mahasiswa" [ref=f4e61]
+            - columnheader "NIM" [ref=f4e62]
+            - columnheader "Role" [ref=f4e63]
+            - columnheader "Tier" [ref=f4e64]
+            - columnheader "PJ Matkul" [ref=f4e65]
+            - columnheader "Password" [ref=f4e66]
+            - columnheader "Aksi" [ref=f4e67]
+        - rowgroup [ref=f4e68]:
+          - row [ref=f4e69]:
+            - cell "1" [ref=f4e70]
+            - cell "ALEXA ALEXA OCTAVIA ISLAMI PASHA" [ref=f4e71]:
+              - text: ALEXA
+              - generic [ref=f4e72]: ALEXA OCTAVIA ISLAMI PASHA
+            - cell "4.33.26.2.01" [ref=f4e73]
+            - cell "Bendahara" [ref=f4e74]
+            - cell "Resource Manager" [ref=f4e76]
+            - cell "Etika Profesi & K3" [ref=f4e77]
+            - cell "Default Reset" [ref=f4e78]:
+              - generic [ref=f4e79]:
+                - generic [ref=f4e80]: Default
+                - button "Reset" [ref=f4e82]:
+                  - generic [aria-hidden] [ref=f4e83]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e84]:
+              - group [ref=f4e85]:
+                - generic "Edit" [ref=f4e86] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara" [selected]
+                - option "PJ Matkul"
+                - option "Anggota"
+          - row [ref=f4e87]:
+            - cell "2" [ref=f4e88]
+            - cell "ARDAN ARDAN RAJA AKMALUL TSAQIF" [ref=f4e89]:
+              - text: ARDAN
+              - generic [ref=f4e90]: ARDAN RAJA AKMALUL TSAQIF
+            - cell "4.33.26.2.02" [ref=f4e91]
+            - cell "PJ Matkul" [ref=f4e92]
+            - cell "Overclocker" [ref=f4e94]
+            - cell "Algoritma dan Pemrograman" [ref=f4e95]
+            - cell "Default Reset" [ref=f4e96]:
+              - generic [ref=f4e97]:
+                - generic [ref=f4e98]: Default
+                - button "Reset" [ref=f4e100]:
+                  - generic [aria-hidden] [ref=f4e101]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e102]:
+              - group [ref=f4e103]:
+                - generic "Edit" [ref=f4e104] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e105]:
+            - cell "3" [ref=f4e106]
+            - cell "ARKHAN ARKHANA DWI RADHITYA" [ref=f4e107]:
+              - text: ARKHAN
+              - generic [ref=f4e108]: ARKHANA DWI RADHITYA
+            - cell "4.33.26.2.03" [ref=f4e109]
+            - cell "Sekretaris" [ref=f4e110]
+            - cell "Tech Documentarian" [ref=f4e112]
+            - cell "Desain Grafis dan Multimedia" [ref=f4e113]
+            - cell "Default Reset" [ref=f4e114]:
+              - generic [ref=f4e115]:
+                - generic [ref=f4e116]: Default
+                - button "Reset" [ref=f4e118]:
+                  - generic [aria-hidden] [ref=f4e119]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e120]:
+              - group [ref=f4e121]:
+                - generic "Edit" [ref=f4e122] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris" [selected]
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota"
+          - row [ref=f4e123]:
+            - cell "4" [ref=f4e124]
+            - cell "BAGAS BAGAS WIJANG ARDETA RIZKA PRAMUDYA" [ref=f4e125]:
+              - text: BAGAS
+              - generic [ref=f4e126]: BAGAS WIJANG ARDETA RIZKA PRAMUDYA
+            - cell "4.33.26.2.04" [ref=f4e127]
+            - cell "PJ Matkul" [ref=f4e128]
+            - cell "System Booster" [ref=f4e130]
+            - cell "Arsitektur dan Organisasi Komputer" [ref=f4e131]
+            - cell "Default Reset" [ref=f4e132]:
+              - generic [ref=f4e133]:
+                - generic [ref=f4e134]: Default
+                - button "Reset" [ref=f4e136]:
+                  - generic [aria-hidden] [ref=f4e137]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e138]:
+              - group [ref=f4e139]:
+                - generic "Edit" [ref=f4e140] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e141]:
+            - cell "5" [ref=f4e142]
+            - cell "CIVILIA CIVILIA EUNIKE BR RUMAPEA" [ref=f4e143]:
+              - text: CIVILIA
+              - generic [ref=f4e144]: CIVILIA EUNIKE BR RUMAPEA
+            - cell "4.33.26.2.05" [ref=f4e145]
+            - cell "Anggota" [ref=f4e146]
+            - cell "System Booster" [ref=f4e148]
+            - cell "—" [ref=f4e149]
+            - cell "Default Reset" [ref=f4e150]:
+              - generic [ref=f4e151]:
+                - generic [ref=f4e152]: Default
+                - button "Reset" [ref=f4e154]:
+                  - generic [aria-hidden] [ref=f4e155]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e156]:
+              - group [ref=f4e157]:
+                - generic "Edit" [ref=f4e158] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota" [selected]
+          - row [ref=f4e159]:
+            - cell "6" [ref=f4e160]
+            - cell "DAMAR DAMAR AGUS SAPUTRA" [ref=f4e161]:
+              - text: DAMAR
+              - generic [ref=f4e162]: DAMAR AGUS SAPUTRA
+            - cell "4.33.26.2.06" [ref=f4e163]
+            - cell "PJ Matkul" [ref=f4e164]
+            - cell "Silent Optimizer" [ref=f4e166]
+            - cell "Etika Profesi & K3" [ref=f4e167]
+            - cell "Default Reset" [ref=f4e168]:
+              - generic [ref=f4e169]:
+                - generic [ref=f4e170]: Default
+                - button "Reset" [ref=f4e172]:
+                  - generic [aria-hidden] [ref=f4e173]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e174]:
+              - group [ref=f4e175]:
+                - generic "Edit" [ref=f4e176] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e177]:
+            - cell "7" [ref=f4e178]
+            - cell "DIMAS DIMAS PUTRA BISONO" [ref=f4e179]:
+              - text: DIMAS
+              - generic [ref=f4e180]: DIMAS PUTRA BISONO
+            - cell "4.33.26.2.07" [ref=f4e181]
+            - cell "PJ Matkul" [ref=f4e182]
+            - cell "Overclocker" [ref=f4e184]
+            - cell "Bahasa Indonesia" [ref=f4e185]
+            - cell "Default Reset" [ref=f4e186]:
+              - generic [ref=f4e187]:
+                - generic [ref=f4e188]: Default
+                - button "Reset" [ref=f4e190]:
+                  - generic [aria-hidden] [ref=f4e191]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e192]:
+              - group [ref=f4e193]:
+                - generic "Edit" [ref=f4e194] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e195]:
+            - cell "8" [ref=f4e196]
+            - cell "FAHRI FAHRIAN ANNAS" [ref=f4e197]:
+              - text: FAHRI
+              - generic [ref=f4e198]: FAHRIAN ANNAS
+            - cell "4.33.26.2.08" [ref=f4e199]
+            - cell "Sekretaris" [ref=f4e200]
+            - cell "Tech Documentarian" [ref=f4e202]
+            - cell "—" [ref=f4e203]
+            - cell "Default Reset" [ref=f4e204]:
+              - generic [ref=f4e205]:
+                - generic [ref=f4e206]: Default
+                - button "Reset" [ref=f4e208]:
+                  - generic [aria-hidden] [ref=f4e209]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e210]:
+              - group [ref=f4e211]:
+                - generic "Edit" [ref=f4e212] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris" [selected]
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota"
+          - row [ref=f4e213]:
+            - cell "9" [ref=f4e214]
+            - cell "FERNANDO FERNANDO ANANDITHA PUTRA PRATAMA" [ref=f4e215]:
+              - text: FERNANDO
+              - generic [ref=f4e216]: FERNANDO ANANDITHA PUTRA PRATAMA
+            - cell "4.33.26.2.09" [ref=f4e217]
+            - cell "Anggota" [ref=f4e218]
+            - cell "Silent Optimizer" [ref=f4e220]
+            - cell "—" [ref=f4e221]
+            - cell "Default Reset" [ref=f4e222]:
+              - generic [ref=f4e223]:
+                - generic [ref=f4e224]: Default
+                - button "Reset" [ref=f4e226]:
+                  - generic [aria-hidden] [ref=f4e227]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e228]:
+              - group [ref=f4e229]:
+                - generic "Edit" [ref=f4e230] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota" [selected]
+          - row [ref=f4e231]:
+            - cell "10" [ref=f4e232]
+            - cell "FATAH HAMAS MUHAMMAD FATAHILLAH" [ref=f4e233]:
+              - text: FATAH
+              - generic [ref=f4e234]: HAMAS MUHAMMAD FATAHILLAH
+            - cell "4.33.26.2.10" [ref=f4e235]
+            - cell "PJ Matkul" [ref=f4e236]
+            - cell "Overclocker" [ref=f4e238]
+            - cell "Pengantar Sistem Informasi" [ref=f4e239]
+            - cell "Default Reset" [ref=f4e240]:
+              - generic [ref=f4e241]:
+                - generic [ref=f4e242]: Default
+                - button "Reset" [ref=f4e244]:
+                  - generic [aria-hidden] [ref=f4e245]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e246]:
+              - group [ref=f4e247]:
+                - generic "Edit" [ref=f4e248] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e249]:
+            - cell "11" [ref=f4e250]
+            - cell "HUSEN HUSEN AJI SANTOSA" [ref=f4e251]:
+              - text: HUSEN
+              - generic [ref=f4e252]: HUSEN AJI SANTOSA
+            - cell "4.33.26.2.11" [ref=f4e253]
+            - cell "PJ Matkul" [ref=f4e254]
+            - cell "Overclocker" [ref=f4e256]
+            - cell "Algoritma dan Pemrograman" [ref=f4e257]
+            - cell "Default Reset" [ref=f4e258]:
+              - generic [ref=f4e259]:
+                - generic [ref=f4e260]: Default
+                - button "Reset" [ref=f4e262]:
+                  - generic [aria-hidden] [ref=f4e263]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e264]:
+              - group [ref=f4e265]:
+                - generic "Edit" [ref=f4e266] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e267]:
+            - cell "12" [ref=f4e268]
+            - cell "INAYAH INAYAH ZAKIATUNNAJA" [ref=f4e269]:
+              - text: INAYAH
+              - generic [ref=f4e270]: INAYAH ZAKIATUNNAJA
+            - cell "4.33.26.2.12" [ref=f4e271]
+            - cell "PJ Matkul" [ref=f4e272]
+            - cell "API Gateway" [ref=f4e274]
+            - cell "Desain Grafis dan Multimedia" [ref=f4e275]
+            - cell "Default Reset" [ref=f4e276]:
+              - generic [ref=f4e277]:
+                - generic [ref=f4e278]: Default
+                - button "Reset" [ref=f4e280]:
+                  - generic [aria-hidden] [ref=f4e281]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e282]:
+              - group [ref=f4e283]:
+                - generic "Edit" [ref=f4e284] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e285]:
+            - cell "13" [ref=f4e286]
+            - cell "JABRIEL JABRIEL HANS TALULA" [ref=f4e287]:
+              - text: JABRIEL
+              - generic [ref=f4e288]: JABRIEL HANS TALULA
+            - cell "4.33.26.2.13" [ref=f4e289]
+            - cell "PJ Matkul" [ref=f4e290]
+            - cell "Master Debugger" [ref=f4e292]
+            - cell "Sistem Basis Data" [ref=f4e293]
+            - cell "Default Reset" [ref=f4e294]:
+              - generic [ref=f4e295]:
+                - generic [ref=f4e296]: Default
+                - button "Reset" [ref=f4e298]:
+                  - generic [aria-hidden] [ref=f4e299]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e300]:
+              - group [ref=f4e301]:
+                - generic "Edit" [ref=f4e302] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e303]:
+            - cell "14" [ref=f4e304]
+            - cell "FAUZAN MOHAMMAD NUR FAUZAN" [ref=f4e305]:
+              - text: FAUZAN
+              - generic [ref=f4e306]: MOHAMMAD NUR FAUZAN
+            - cell "4.33.26.2.14" [ref=f4e307]
+            - cell "Ketua" [ref=f4e308]
+            - cell "Master Architect" [ref=f4e310]
+            - cell "—" [ref=f4e311]
+            - cell "Aktif Reset" [ref=f4e312]:
+              - generic [ref=f4e313]:
+                - generic [ref=f4e314]: Aktif
+                - button "Reset" [ref=f4e316]:
+                  - generic [aria-hidden] [ref=f4e317]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e318]:
+              - group [ref=f4e319]:
+                - generic "Edit" [ref=f4e320] [cursor=pointer]
+                - option "Ketua" [selected]
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota"
+          - row [ref=f4e321]:
+            - cell "15" [ref=f4e322]
+            - cell "NADZIF MUHAMMAD NADZIF ANNASYWA" [ref=f4e323]:
+              - text: NADZIF
+              - generic [ref=f4e324]: MUHAMMAD NADZIF ANNASYWA
+            - cell "4.33.26.2.15" [ref=f4e325]
+            - cell "PJ Matkul" [ref=f4e326]
+            - cell "System Booster" [ref=f4e328]
+            - cell "Matematika Diskrit" [ref=f4e329]
+            - cell "Default Reset" [ref=f4e330]:
+              - generic [ref=f4e331]:
+                - generic [ref=f4e332]: Default
+                - button "Reset" [ref=f4e334]:
+                  - generic [aria-hidden] [ref=f4e335]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e336]:
+              - group [ref=f4e337]:
+                - generic "Edit" [ref=f4e338] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e339]:
+            - cell "16" [ref=f4e340]
+            - cell "RAIHAN MUHAMMAD RAIHAN BARIQ" [ref=f4e341]:
+              - text: RAIHAN
+              - generic [ref=f4e342]: MUHAMMAD RAIHAN BARIQ
+            - cell "4.33.26.2.16" [ref=f4e343]
+            - cell "Anggota" [ref=f4e344]
+            - cell "Silent Optimizer" [ref=f4e346]
+            - cell "—" [ref=f4e347]
+            - cell "Default Reset" [ref=f4e348]:
+              - generic [ref=f4e349]:
+                - generic [ref=f4e350]: Default
+                - button "Reset" [ref=f4e352]:
+                  - generic [aria-hidden] [ref=f4e353]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e354]:
+              - group [ref=f4e355]:
+                - generic "Edit" [ref=f4e356] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota" [selected]
+          - row [ref=f4e357]:
+            - cell "17" [ref=f4e358]
+            - cell "CALLYSTA NADINE CALLYSTA DANISWARA" [ref=f4e359]:
+              - text: CALLYSTA
+              - generic [ref=f4e360]: NADINE CALLYSTA DANISWARA
+            - cell "4.33.26.2.17" [ref=f4e361]
+            - cell "PJ Matkul" [ref=f4e362]
+            - cell "Silent Optimizer" [ref=f4e364]
+            - cell "Matematika Diskrit" [ref=f4e365]
+            - cell "Default Reset" [ref=f4e366]:
+              - generic [ref=f4e367]:
+                - generic [ref=f4e368]: Default
+                - button "Reset" [ref=f4e370]:
+                  - generic [aria-hidden] [ref=f4e371]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e372]:
+              - group [ref=f4e373]:
+                - generic "Edit" [ref=f4e374] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e375]:
+            - cell "18" [ref=f4e376]
+            - cell "NADYA NADYA FITRIAN MAHARANI" [ref=f4e377]:
+              - text: NADYA
+              - generic [ref=f4e378]: NADYA FITRIAN MAHARANI
+            - cell "4.33.26.2.18" [ref=f4e379]
+            - cell "PJ Matkul" [ref=f4e380]
+            - cell "API Gateway" [ref=f4e382]
+            - cell "Sistem Operasi" [ref=f4e383]
+            - cell "Default Reset" [ref=f4e384]:
+              - generic [ref=f4e385]:
+                - generic [ref=f4e386]: Default
+                - button "Reset" [ref=f4e388]:
+                  - generic [aria-hidden] [ref=f4e389]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e390]:
+              - group [ref=f4e391]:
+                - generic "Edit" [ref=f4e392] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e393]:
+            - cell "19" [ref=f4e394]
+            - cell "NAJWA NAJWA YOGI PRATIWI" [ref=f4e395]:
+              - text: NAJWA
+              - generic [ref=f4e396]: NAJWA YOGI PRATIWI
+            - cell "4.33.26.2.19" [ref=f4e397]
+            - cell "Wakil Ketua" [ref=f4e398]
+            - cell "Scrum Master" [ref=f4e400]
+            - cell "—" [ref=f4e401]
+            - cell "Default Reset" [ref=f4e402]:
+              - generic [ref=f4e403]:
+                - generic [ref=f4e404]: Default
+                - button "Reset" [ref=f4e406]:
+                  - generic [aria-hidden] [ref=f4e407]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e408]:
+              - group [ref=f4e409]:
+                - generic "Edit" [ref=f4e410] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua" [selected]
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota"
+          - row [ref=f4e411]:
+            - cell "20" [ref=f4e412]
+            - cell "NIKITA NIKITA KHAIRANY SUNARYA" [ref=f4e413]:
+              - text: NIKITA
+              - generic [ref=f4e414]: NIKITA KHAIRANY SUNARYA
+            - cell "4.33.26.2.20" [ref=f4e415]
+            - cell "Bendahara" [ref=f4e416]
+            - cell "Resource Manager" [ref=f4e418]
+            - cell "Bahasa Indonesia" [ref=f4e419]
+            - cell "Default Reset" [ref=f4e420]:
+              - generic [ref=f4e421]:
+                - generic [ref=f4e422]: Default
+                - button "Reset" [ref=f4e424]:
+                  - generic [aria-hidden] [ref=f4e425]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e426]:
+              - group [ref=f4e427]:
+                - generic "Edit" [ref=f4e428] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara" [selected]
+                - option "PJ Matkul"
+                - option "Anggota"
+          - row [ref=f4e429]:
+            - cell "21" [ref=f4e430]
+            - cell "RAFI RAFI MAJDUDDIN AKMAL" [ref=f4e431]:
+              - text: RAFI
+              - generic [ref=f4e432]: RAFI MAJDUDDIN AKMAL
+            - cell "4.33.26.2.21" [ref=f4e433]
+            - cell "PJ Matkul" [ref=f4e434]
+            - cell "Silent Optimizer" [ref=f4e436]
+            - cell "Sistem Operasi" [ref=f4e437]
+            - cell "Default Reset" [ref=f4e438]:
+              - generic [ref=f4e439]:
+                - generic [ref=f4e440]: Default
+                - button "Reset" [ref=f4e442]:
+                  - generic [aria-hidden] [ref=f4e443]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e444]:
+              - group [ref=f4e445]:
+                - generic "Edit" [ref=f4e446] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e447]:
+            - cell "22" [ref=f4e448]
+            - cell "FADHEL ROSYADAN FADHEL WICHAKSAN" [ref=f4e449]:
+              - text: FADHEL
+              - generic [ref=f4e450]: ROSYADAN FADHEL WICHAKSAN
+            - cell "4.33.26.2.22" [ref=f4e451]
+            - cell "PJ Matkul" [ref=f4e452]
+            - cell "Master Debugger" [ref=f4e454]
+            - cell "Arsitektur dan Organisasi Komputer" [ref=f4e455]
+            - cell "Default Reset" [ref=f4e456]:
+              - generic [ref=f4e457]:
+                - generic [ref=f4e458]: Default
+                - button "Reset" [ref=f4e460]:
+                  - generic [aria-hidden] [ref=f4e461]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e462]:
+              - group [ref=f4e463]:
+                - generic "Edit" [ref=f4e464] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e465]:
+            - cell "23" [ref=f4e466]
+            - cell "DANDI STANISLAUS DANDI GARDA KARUNA SAMUDRA" [ref=f4e467]:
+              - text: DANDI
+              - generic [ref=f4e468]: STANISLAUS DANDI GARDA KARUNA SAMUDRA
+            - cell "4.33.26.2.23" [ref=f4e469]
+            - cell "PJ Matkul" [ref=f4e470]
+            - cell "System Booster" [ref=f4e472]
+            - cell "Pengantar Sistem Informasi" [ref=f4e473]
+            - cell "Default Reset" [ref=f4e474]:
+              - generic [ref=f4e475]:
+                - generic [ref=f4e476]: Default
+                - button "Reset" [ref=f4e478]:
+                  - generic [aria-hidden] [ref=f4e479]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e480]:
+              - group [ref=f4e481]:
+                - generic "Edit" [ref=f4e482] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e483]:
+            - cell "24" [ref=f4e484]
+            - cell "WILDAN WILDAN FIRDAUS" [ref=f4e485]:
+              - text: WILDAN
+              - generic [ref=f4e486]: WILDAN FIRDAUS
+            - cell "4.33.26.2.24" [ref=f4e487]
+            - cell "PJ Matkul" [ref=f4e488]
+            - cell "Overclocker" [ref=f4e490]
+            - cell "Sistem Basis Data" [ref=f4e491]
+            - cell "Default Reset" [ref=f4e492]:
+              - generic [ref=f4e493]:
+                - generic [ref=f4e494]: Default
+                - button "Reset" [ref=f4e496]:
+                  - generic [aria-hidden] [ref=f4e497]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e498]:
+              - group [ref=f4e499]:
+                - generic "Edit" [ref=f4e500] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul" [selected]
+                - option "Anggota"
+          - row [ref=f4e501]:
+            - cell "25" [ref=f4e502]
+            - cell "REZA YAZID REZA EL SYARIF" [ref=f4e503]:
+              - text: REZA
+              - generic [ref=f4e504]: YAZID REZA EL SYARIF
+            - cell "4.33.26.2.25" [ref=f4e505]
+            - cell "Anggota" [ref=f4e506]
+            - cell "API Gateway" [ref=f4e508]
+            - cell "—" [ref=f4e509]
+            - cell "Default Reset" [ref=f4e510]:
+              - generic [ref=f4e511]:
+                - generic [ref=f4e512]: Default
+                - button "Reset" [ref=f4e514]:
+                  - generic [aria-hidden] [ref=f4e515]: lock_reset
+                  - text: Reset
+            - cell [ref=f4e516]:
+              - group [ref=f4e517]:
+                - generic "Edit" [ref=f4e518] [cursor=pointer]
+                - option "Ketua"
+                - option "Wakil Ketua"
+                - option "Sekretaris"
+                - option "Bendahara"
+                - option "PJ Matkul"
+                - option "Anggota" [selected]
+      - generic [ref=f4e519]:
+        - heading "Catatan Operasional" [level=2] [ref=f4e520]
+        - paragraph [ref=f4e521]: Reset Seed akan menghapus seluruh data dinamis (pengumuman, tugas, kas, materi) dan memuat ulang data demo. Password default mengikuti pola NICKNAME + 2 digit terakhir NIM.

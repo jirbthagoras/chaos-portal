@@ -1,0 +1,221 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - complementary [ref=f6e3]:
+      - generic [ref=f6e4]:
+        - link "TI-1C Class Portal TRK // 2026" [ref=f6e5] [cursor=pointer]:
+          - /url: /dashboard
+          - generic [ref=f6e6]: TI-1C
+          - generic [ref=f6e7]: Class Portal
+          - generic [ref=f6e8]: TRK // 2026
+        - navigation [ref=f6e10]:
+          - link "Ringkasan" [ref=f6e11] [cursor=pointer]:
+            - /url: /dashboard
+            - generic [aria-hidden] [ref=f6e12]: dashboard
+            - text: Ringkasan
+          - link "Pengumuman" [ref=f6e13] [cursor=pointer]:
+            - /url: /dashboard/pengumuman
+            - generic [aria-hidden] [ref=f6e14]: campaign
+            - text: Pengumuman
+          - link "Tugas" [ref=f6e15] [cursor=pointer]:
+            - /url: /dashboard/tugas
+            - generic [aria-hidden] [ref=f6e16]: task_alt
+            - text: Tugas
+          - link "Mata Kuliah" [ref=f6e17] [cursor=pointer]:
+            - /url: /dashboard/matkul
+            - generic [aria-hidden] [ref=f6e18]: menu_book
+            - text: Mata Kuliah
+          - link "Kas Kelas" [ref=f6e19] [cursor=pointer]:
+            - /url: /dashboard/kas
+            - generic [aria-hidden] [ref=f6e20]: payments
+            - text: Kas Kelas
+          - link "Jadwal" [ref=f6e21] [cursor=pointer]:
+            - /url: /dashboard/jadwal
+            - generic [aria-hidden] [ref=f6e22]: calendar_month
+            - text: Jadwal
+          - link "Admin" [ref=f6e23] [cursor=pointer]:
+            - /url: /dashboard/admin
+            - generic [aria-hidden] [ref=f6e24]: admin_panel_settings
+            - text: Admin
+      - generic [ref=f6e25]:
+        - generic [ref=f6e26]:
+          - paragraph [ref=f6e27]: FAUZAN
+          - paragraph [ref=f6e28]: ketua · Master Architect
+        - link "Ganti Password" [ref=f6e29] [cursor=pointer]:
+          - /url: /ganti-password
+          - generic [aria-hidden] [ref=f6e30]: lock
+          - text: Ganti Password
+        - button "Keluar" [ref=f6e32]:
+          - generic [aria-hidden] [ref=f6e33]: logout
+          - text: Keluar
+    - main [ref=f6e35]:
+      - generic [ref=f6e36]:
+        - generic [ref=f6e37]:
+          - generic [ref=f6e38]:
+            - generic [ref=f6e39]: ACADEMIC // MATKUL
+            - heading "Mata Kuliah & Materi" [level=1] [ref=f6e40]
+            - paragraph [ref=f6e41]: Bank materi resmi per mata kuliah. PJ bertanggung jawab mengunggah berkas.
+          - generic [ref=f6e42]: 9 mata kuliah
+        - generic [ref=f6e44]:
+          - generic [ref=f6e45]:
+            - heading "Unggah Materi" [level=2] [ref=f6e46]
+            - generic [aria-hidden] [ref=f6e47]: upload_file
+          - generic [ref=f6e48]:
+            - generic [ref=f6e49]:
+              - generic [ref=f6e50]:
+                - generic [ref=f6e51]: Mata Kuliah
+                - combobox "Mata Kuliah" [ref=f6e52]:
+                  - option "Pilih mata kuliah" [disabled] [selected]
+                  - option "Algoritma dan Pemrograman"
+                  - option "Arsitektur dan Organisasi Komputer"
+                  - option "Bahasa Indonesia"
+                  - option "Desain Grafis dan Multimedia"
+                  - option "Etika Profesi & K3"
+                  - option "Matematika Diskrit"
+                  - option "Pengantar Sistem Informasi"
+                  - option "Sistem Basis Data"
+                  - option "Sistem Operasi"
+              - generic [ref=f6e53]:
+                - generic [ref=f6e54]: Judul Materi
+                - textbox "Judul Materi" [ref=f6e55]:
+                  - /placeholder: "Contoh: Slide Pertemuan 3"
+            - generic [ref=f6e56]:
+              - generic [ref=f6e57]: Catatan
+              - textbox "Catatan" [ref=f6e58]:
+                - /placeholder: Keterangan tambahan...
+              - generic [ref=f6e59]: Opsional
+            - generic [ref=f6e60]:
+              - generic [ref=f6e61]:
+                - generic [ref=f6e62]: Berkas
+                - button "Berkas" [ref=f6e63]
+                - generic [ref=f6e64]: PDF, dokumen, gambar, atau arsip (maks 15 MB)
+              - generic [ref=f6e65]:
+                - generic [ref=f6e66]: Atau Tautan
+                - textbox "Atau Tautan" [ref=f6e67]:
+                  - /placeholder: https://...
+                - generic [ref=f6e68]: Google Drive, OneDrive, dll.
+            - button "Unggah Materi" [ref=f6e69]:
+              - generic [aria-hidden] [ref=f6e70]: upload
+              - text: Unggah Materi
+        - generic [ref=f6e71]:
+          - generic [ref=f6e72]:
+            - generic [ref=f6e73]:
+              - generic [ref=f6e74]:
+                - generic [ref=f6e75]: ALGO
+                - generic [ref=f6e76]: 2 sesi
+              - heading "Algoritma dan Pemrograman" [level=2] [ref=f6e77]
+              - paragraph [ref=f6e78]: ARIF FITRA SETYAWAN
+              - paragraph [ref=f6e79]: "PJ: ARDAN, HUSEN"
+            - generic [ref=f6e80]:
+              - generic [ref=f6e81]: Materi (0)
+              - paragraph [ref=f6e82]: Belum ada materi yang diunggah.
+          - generic [ref=f6e83]:
+            - generic [ref=f6e84]:
+              - generic [ref=f6e85]:
+                - generic [ref=f6e86]: AOK
+                - generic [ref=f6e87]: 2 sesi
+              - heading "Arsitektur dan Organisasi Komputer" [level=2] [ref=f6e88]
+              - paragraph [ref=f6e89]: IDHAWATI HESTININGSIH
+              - paragraph [ref=f6e90]: "PJ: BAGAS, FADHEL"
+            - generic [ref=f6e91]:
+              - generic [ref=f6e92]: Materi (0)
+              - paragraph [ref=f6e93]: Belum ada materi yang diunggah.
+          - generic [ref=f6e94]:
+            - generic [ref=f6e95]:
+              - generic [ref=f6e96]:
+                - generic [ref=f6e97]: BIND
+                - generic [ref=f6e98]: 1 sesi
+              - heading "Bahasa Indonesia" [level=2] [ref=f6e99]
+              - paragraph [ref=f6e100]: NETTY NURDIYANI
+              - paragraph [ref=f6e101]: "PJ: DIMAS, NIKITA"
+            - generic [ref=f6e102]:
+              - generic [ref=f6e103]: Materi (0)
+              - paragraph [ref=f6e104]: Belum ada materi yang diunggah.
+          - generic [ref=f6e105]:
+            - generic [ref=f6e106]:
+              - generic [ref=f6e107]:
+                - generic [ref=f6e108]: DGM
+                - generic [ref=f6e109]: 1 sesi
+              - heading "Desain Grafis dan Multimedia" [level=2] [ref=f6e110]
+              - paragraph [ref=f6e111]: MUTTABIK FATHUL LATHIEF
+              - paragraph [ref=f6e112]: "PJ: ARKHAN, INAYAH"
+            - generic [ref=f6e113]:
+              - generic [ref=f6e114]: Materi (0)
+              - paragraph [ref=f6e115]: Belum ada materi yang diunggah.
+          - generic [ref=f6e116]:
+            - generic [ref=f6e117]:
+              - generic [ref=f6e118]:
+                - generic [ref=f6e119]: EPK3
+                - generic [ref=f6e120]: 1 sesi
+              - heading "Etika Profesi & K3" [level=2] [ref=f6e121]
+              - paragraph [ref=f6e122]: TRI RAHARJO YUDANTORO
+              - paragraph [ref=f6e123]: "PJ: ALEXA, DAMAR"
+            - generic [ref=f6e124]:
+              - generic [ref=f6e125]: Materi (0)
+              - paragraph [ref=f6e126]: Belum ada materi yang diunggah.
+          - generic [ref=f6e127]:
+            - generic [ref=f6e128]:
+              - generic [ref=f6e129]:
+                - generic [ref=f6e130]: MATDIS
+                - generic [ref=f6e131]: 1 sesi
+              - heading "Matematika Diskrit" [level=2] [ref=f6e132]
+              - paragraph [ref=f6e133]: ISWANTI
+              - paragraph [ref=f6e134]: "PJ: NADZIF, CALLYSTA"
+            - generic [ref=f6e135]:
+              - generic [ref=f6e136]: Materi (0)
+              - paragraph [ref=f6e137]: Belum ada materi yang diunggah.
+          - generic [ref=f6e138]:
+            - generic [ref=f6e139]:
+              - generic [ref=f6e140]:
+                - generic [ref=f6e141]: PSI
+                - generic [ref=f6e142]: 1 sesi
+              - heading "Pengantar Sistem Informasi" [level=2] [ref=f6e143]
+              - paragraph [ref=f6e144]: Anton Satria Prabuwono
+              - paragraph [ref=f6e145]: "PJ: FATAH, DANDI"
+            - generic [ref=f6e146]:
+              - generic [ref=f6e147]: Materi (0)
+              - paragraph [ref=f6e148]: Belum ada materi yang diunggah.
+          - generic [ref=f6e149]:
+            - generic [ref=f6e150]:
+              - generic [ref=f6e151]:
+                - generic [ref=f6e152]: SBD
+                - generic [ref=f6e153]: 1 sesi
+              - heading "Sistem Basis Data" [level=2] [ref=f6e154]
+              - paragraph [ref=f6e155]: SLAMET HANDOKO
+              - paragraph [ref=f6e156]: "PJ: JABRIEL, WILDAN"
+            - generic [ref=f6e157]:
+              - generic [ref=f6e158]: Materi (1)
+              - generic [ref=f6e159]:
+                - generic [ref=f6e160]:
+                  - generic [ref=f6e161]: Modul 1 — ERD & Normalisasi
+                  - generic [ref=f6e162]: JABRIEL · 04 Des 2026
+                  - generic [ref=f6e163]: Bacaan wajib sebelum praktikum pekan depan.
+                - generic [ref=f6e164]:
+                  - link "Buka" [ref=f6e165] [cursor=pointer]:
+                    - /url: https://drive.google.com/
+                    - generic [aria-hidden] [ref=f6e166]: open_in_new
+                    - text: Buka
+                  - button [ref=f6e168]:
+                    - generic [aria-hidden] [ref=f6e169]: delete
+          - generic [ref=f6e170]:
+            - generic [ref=f6e171]:
+              - generic [ref=f6e172]:
+                - generic [ref=f6e173]: SO
+                - generic [ref=f6e174]: 2 sesi
+              - heading "Sistem Operasi" [level=2] [ref=f6e175]
+              - paragraph [ref=f6e176]: Aminnudin
+              - paragraph [ref=f6e177]: "PJ: NADYA, RAFI"
+            - generic [ref=f6e178]:
+              - generic [ref=f6e179]: Materi (1)
+              - generic [ref=f6e180]:
+                - generic [ref=f6e181]:
+                  - generic [ref=f6e182]: Slide 01 — Pengantar Sistem Operasi
+                  - generic [ref=f6e183]: NADYA · 04 Des 2026
+                  - generic [ref=f6e184]: Berisi ringkasan proses, thread, dan penjadwalan.
+                - generic [ref=f6e185]:
+                  - link "Buka" [ref=f6e186] [cursor=pointer]:
+                    - /url: https://drive.google.com/
+                    - generic [aria-hidden] [ref=f6e187]: open_in_new
+                    - text: Buka
+                  - button [ref=f6e189]:
+                    - generic [aria-hidden] [ref=f6e190]: delete
+  - alert [ref=f6e191]
