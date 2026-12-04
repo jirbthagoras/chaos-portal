@@ -10,6 +10,9 @@ export default async function LoginPage() {
   const user = await getCurrentUser();
   if (user) redirect(user.mustChangePassword ? "/ganti-password" : "/dashboard");
 
+  // Demo login can be disabled via environment variable
+  const demoLoginEnabled = process.env.DEMO_LOGIN !== "false";
+
   return (
     <main className="min-h-screen flex flex-col">
       <div className="border-b-2 border-ink bg-surface-lowest">
@@ -46,7 +49,7 @@ export default async function LoginPage() {
               </span>
             </div>
 
-            <LoginForm />
+            <LoginForm showDemoLogin={demoLoginEnabled} />
 
             <div className="border-t-2 border-ink pt-gutter-sm">
               <p className="font-body text-body-sm text-muted">

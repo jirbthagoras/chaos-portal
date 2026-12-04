@@ -15,7 +15,7 @@ const demoRoles = [
   { role: "user", label: "Anggota", tone: "neutral" as const },
 ];
 
-export function LoginForm() {
+export function LoginForm({ showDemoLogin = true }: { showDemoLogin?: boolean }) {
   const [state, formAction, pending] = useActionState(loginAction, initialState);
 
   return (
@@ -57,25 +57,27 @@ export function LoginForm() {
         </Button>
       </form>
 
-      <div className="border-t-2 border-dashed border-ink pt-gutter-md flex flex-col gap-gutter-sm">
-        <div className="flex items-center justify-between gap-2">
-          <span className="font-label text-label-md uppercase text-ink">Quick Login Demo</span>
-          <Badge tone="cyan">1 klik</Badge>
+      {showDemoLogin ? (
+        <div className="border-t-2 border-dashed border-ink pt-gutter-md flex flex-col gap-gutter-sm">
+          <div className="flex items-center justify-between gap-2">
+            <span className="font-label text-label-md uppercase text-ink">Quick Login Demo</span>
+            <Badge tone="cyan">1 klik</Badge>
+          </div>
+          <p className="font-body text-body-sm text-muted">
+            Masuk instan sebagai perwakilan tiap peran untuk pengujian.
+          </p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            {demoRoles.map((item) => (
+              <form key={item.role} action={demoLoginAction}>
+                <input type="hidden" name="role" value={item.role} />
+                <Button type="submit" size="sm" variant={item.tone === "neutral" ? "outline" : item.tone} className="w-full">
+                  {item.label}
+                </Button>
+              </form>
+            ))}
+          </div>
         </div>
-        <p className="font-body text-body-sm text-muted">
-          Masuk instan sebagai perwakilan tiap peran untuk pengujian.
-        </p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-          {demoRoles.map((item) => (
-            <form key={item.role} action={demoLoginAction}>
-              <input type="hidden" name="role" value={item.role} />
-              <Button type="submit" size="sm" variant={item.tone === "neutral" ? "outline" : item.tone} className="w-full">
-                {item.label}
-              </Button>
-            </form>
-          ))}
-        </div>
-      </div>
+      ) : null}
     </div>
   );
 }
