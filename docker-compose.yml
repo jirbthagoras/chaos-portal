@@ -7,6 +7,7 @@ services:
       DATABASE_PATH: /data/portal.db
       UPLOAD_DIR: /data/uploads
       JWT_SECRET: ${JWT_SECRET:?JWT_SECRET is required}
+      DEMO_LOGIN: ${DEMO_LOGIN:?DEMO_LOGIN is required}
     volumes:
       - sqlite_data:/data
       - uploads:/data/uploads
