@@ -1,0 +1,52 @@
+import type { Student } from "@/lib/db/schema";
+
+export type Role = "ketua" | "wakil" | "sekretaris" | "bendahara" | "pj" | "user";
+
+export const ROLE_LABELS: Record<Role, string> = {
+  ketua: "Ketua",
+  wakil: "Wakil Ketua",
+  sekretaris: "Sekretaris",
+  bendahara: "Bendahara",
+  pj: "PJ Matkul",
+  user: "Anggota",
+};
+
+export function roleLabel(role: string) {
+  return ROLE_LABELS[role as Role] ?? role;
+}
+
+const announcementRoles = new Set(["ketua", "wakil", "sekretaris", "bendahara"]);
+const activityRoles = new Set(["ketua", "wakil", "sekretaris"]);
+const academicAdminRoles = new Set(["ketua", "wakil", "sekretaris"]);
+const treasuryRoles = new Set(["ketua", "wakil", "bendahara"]);
+const masterRoles = new Set(["ketua", "wakil"]);
+
+export function canManageAnnouncements(user: Student) {
+  return announcementRoles.has(user.role);
+}
+
+export function canManageActivity(user: Student) {
+  return activityRoles.has(user.role);
+}
+
+export function canManageAllAcademics(user: Student) {
+  return academicAdminRoles.has(user.role);
+}
+
+export function canManageCourse(user: Student, courseId: string) {
+  if (academicAdminRoles.has(user.role)) return true;
+  if (user.role === "pj") return user.pjCourses.includes(courseId);
+  return false;
+}
+
+export function canManageTreasury(user: Student) {
+  return treasuryRoles.has(user.role);
+}
+
+export function canManageMaster(user: Student) {
+  return masterRoles.has(user.role);
+}
+
+export function canComment(user: Student | null): user is Student {
+  return Boolean(user);
+}

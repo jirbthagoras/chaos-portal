@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      DATABASE_PATH: /data/portal.db
+      UPLOAD_DIR: /data/uploads
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET is required}
+    volumes:
+      - sqlite_data:/data
+      - uploads:/data/uploads
+    ports:
+      - "127.0.0.1:3000:3000"
+
+volumes:
+  sqlite_data:
+  uploads:
