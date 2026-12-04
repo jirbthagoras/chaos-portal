@@ -32,7 +32,7 @@ export default async function TreasuryPage() {
         action={<Badge tone="lime">{treasury.dates.length} pekan tercatat</Badge>}
       />
 
-      <section className="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
         <StatCard label="Saldo" value={formatRupiah(treasury.totalBalance)} tone="lime" />
         <StatCard label="Pemasukan" value={formatRupiah(treasury.totalIncome)} tone="cyan" />
         <StatCard label="Pengeluaran" value={formatRupiah(treasury.totalExpense)} tone="coral" />

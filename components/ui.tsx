@@ -241,7 +241,7 @@ export function StatCard({
       )}
     >
       <span className="font-label text-label-md uppercase text-ink/80">{label}</span>
-      <span className="font-display text-headline-lg text-ink tabular">{value}</span>
+      <span className="font-display text-headline-lg text-ink tabular text-balance md:text-nowrap w-full break-words">{value}</span>
       {hint ? (
         <span className="font-label text-label-sm text-ink/70 tabular">{hint}</span>
       ) : null}
