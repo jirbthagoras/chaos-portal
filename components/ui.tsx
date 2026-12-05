@@ -84,12 +84,30 @@ const badgeTones = {
   danger: "bg-error text-white",
 } as const;
 
+export type BadgeTone = keyof typeof badgeTones;
+
+export function announcementTone(category: string): BadgeTone {
+  switch (category.toUpperCase()) {
+    case "INFO":
+      return "cyan";
+    case "AKADEMIK":
+      return "lime";
+    case "KAS":
+    case "KEUANGAN":
+      return "yellow";
+    case "URGENT":
+      return "coral";
+    default:
+      return "neutral";
+  }
+}
+
 export function Badge({
   tone = "neutral",
   className,
   children,
 }: {
-  tone?: keyof typeof badgeTones;
+  tone?: BadgeTone;
   className?: string;
   children: ReactNode;
 }) {

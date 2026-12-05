@@ -11,11 +11,13 @@ export function AnnouncementEditForm({
   title,
   content,
   category,
+  categories,
 }: {
   id: string;
   title: string;
   content: string;
   category: string;
+  categories: string[];
 }) {
   const [state, formAction, pending] = useActionState(updateAnnouncementAction, initialState);
 
@@ -32,10 +34,11 @@ export function AnnouncementEditForm({
           </Field>
           <Field label="Kategori" htmlFor={`edit-category-${id}`}>
             <Select id={`edit-category-${id}`} name="category" defaultValue={category}>
-              <option value="INFO">Info</option>
-              <option value="AKADEMIK">Akademik</option>
-              <option value="KAS">Kas</option>
-              <option value="URGENT">Urgent</option>
+              {categories.map((cat) => (
+                <option key={cat} value={cat}>
+                  {cat === "AKADEMIK" ? "Akademik" : cat === "KAS" ? "Kas" : cat === "URGENT" ? "Urgent" : "Info"}
+                </option>
+              ))}
             </Select>
           </Field>
         </div>

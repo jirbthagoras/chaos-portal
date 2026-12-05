@@ -3,7 +3,14 @@ import {
   getCommentsWithAuthors,
 } from "@/lib/queries";
 import { requireDashboardUser } from "@/lib/auth";
-import { canManageAnnouncements, roleLabel } from "@/lib/roles";
+import {
+  canDeleteAnnouncement,
+  canEditAnnouncement,
+  canManageAnnouncements,
+  canPinAnnouncement,
+  getAnnouncementCategories,
+  roleLabel,
+} from "@/lib/roles";
 import {
   deleteAnnouncementAction,
   deleteCommentAction,
@@ -12,7 +19,7 @@ import {
 import { AnnouncementComposer } from "@/components/dashboard/announcement-composer";
 import { AnnouncementEditForm } from "@/components/dashboard/announcement-edit-form";
 import { CommentForm } from "@/components/dashboard/comment-form";
-import { Badge, Button, Card, EmptyState, Icon, SectionHeading } from "@/components/ui";
+import { Badge, Button, Card, EmptyState, Icon, SectionHeading, announcementTone } from "@/components/ui";
 import { relativeTime } from "@/lib/utils";
 
 export default async function AnnouncementsPage() {
@@ -22,6 +29,8 @@ export default async function AnnouncementsPage() {
     Promise.resolve(getCommentsWithAuthors()),
   ]);
   const canManage = canManageAnnouncements(user);
+  const categories = getAnnouncementCategories(user);
+  const canPin = canPinAnnouncement(user);
 
   const commentsByAnnouncement = new Map<string, typeof comments>();
   for (const comment of comments) {
@@ -39,7 +48,7 @@ export default async function AnnouncementsPage() {
         action={<Badge tone="cyan">{announcements.length} posting</Badge>}
       />
 
-      {canManage ? <AnnouncementComposer userRole={user.role} /> : null}
+      {canManage ? <AnnouncementComposer categories={categories} /> : null}
 
       {announcements.length === 0 ? (
         <EmptyState title="Belum ada pengumuman" description="Forum masih sepi. Cek lagi nanti." />
@@ -48,13 +57,17 @@ export default async function AnnouncementsPage() {
           {announcements.map((announcement) => {
             const list = commentsByAnnouncement.get(announcement.id) ?? [];
             const topLevel = list.filter((comment) => comment.parentCommentId === null);
+            const editable = canEditAnnouncement(user, announcement.authorId);
+            const deletable = canDeleteAnnouncement(user, announcement.authorId);
+            const showActions = canPin || deletable;
             return (
               <Card key={announcement.id} className="p-gutter-lg flex flex-col gap-gutter-md">
                 <div className="flex flex-wrap items-start justify-between gap-gutter-sm">
                   <div className="flex flex-col gap-2">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <Badge tone={announcement.isPinned ? "coral" : "cyan"}>
-                        {announcement.isPinned ? "PINNED" : announcement.category}
+                      {announcement.isPinned ? <Badge tone="dark">PINNED</Badge> : null}
+                      <Badge tone={announcementTone(announcement.category)}>
+                        {announcement.category}
                       </Badge>
                       <span className="font-label text-label-sm text-muted uppercase">
                         {announcement.authorNickname ?? "Sistem"} ·{" "}
@@ -64,33 +77,38 @@ export default async function AnnouncementsPage() {
                     </div>
                     <h2 className="font-headline text-headline-md text-ink">{announcement.title}</h2>
                   </div>
-                  {canManage ? (
+                  {showActions ? (
                     <div className="flex items-center gap-gutter-sm">
-                      <form action={togglePinAction}>
-                        <input type="hidden" name="id" value={announcement.id} />
-                        <Button type="submit" size="sm" variant={announcement.isPinned ? "yellow" : "outline"}>
-                          <Icon name="push_pin" className="text-[16px]" />
-                          {announcement.isPinned ? "Lepas Pin" : "Pin"}
-                        </Button>
-                      </form>
-                      <form action={deleteAnnouncementAction}>
-                        <input type="hidden" name="id" value={announcement.id} />
-                        <Button type="submit" size="sm" variant="coral">
-                          <Icon name="delete" className="text-[16px]" /> Hapus
-                        </Button>
-                      </form>
+                      {canPin ? (
+                        <form action={togglePinAction}>
+                          <input type="hidden" name="id" value={announcement.id} />
+                          <Button type="submit" size="sm" variant={announcement.isPinned ? "yellow" : "outline"}>
+                            <Icon name="push_pin" className="text-[16px]" />
+                            {announcement.isPinned ? "Lepas Pin" : "Pin"}
+                          </Button>
+                        </form>
+                      ) : null}
+                      {deletable ? (
+                        <form action={deleteAnnouncementAction}>
+                          <input type="hidden" name="id" value={announcement.id} />
+                          <Button type="submit" size="sm" variant="coral">
+                            <Icon name="delete" className="text-[16px]" /> Hapus
+                          </Button>
+                        </form>
+                      ) : null}
                     </div>
                   ) : null}
                 </div>
 
                 <p className="font-body text-body-md text-ink whitespace-pre-line">{announcement.content}</p>
 
-                {canManage ? (
+                {editable ? (
                   <AnnouncementEditForm
                     id={announcement.id}
                     title={announcement.title}
                     content={announcement.content}
                     category={announcement.category}
+                    categories={categories}
                   />
                 ) : null}
 

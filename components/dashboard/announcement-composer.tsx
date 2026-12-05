@@ -6,18 +6,8 @@ import { Button, Card, Field, Icon, Input, Select, Textarea } from "@/components
 
 const initialState: FormState = {};
 
-export function AnnouncementComposer({ userRole }: { userRole: string }) {
+export function AnnouncementComposer({ categories }: { categories: string[] }) {
   const [state, formAction, pending] = useActionState(createAnnouncementAction, initialState);
-
-  const categories = userRole === "ketua" || userRole === "wakil"
-    ? ["INFO", "AKADEMIK", "KAS", "URGENT"]
-    : userRole === "sekretaris"
-      ? ["INFO", "URGENT"]
-      : userRole === "bendahara"
-        ? ["KAS"]
-        : userRole === "pj"
-          ? ["AKADEMIK"]
-          : [];
 
   return (
     <Card className="p-gutter-lg flex flex-col gap-gutter-md">

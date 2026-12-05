@@ -25,6 +25,19 @@ export function canManageAnnouncements(user: Student) {
   return announcementRoles.has(user.role);
 }
 
+export function canEditAnnouncement(user: Student, authorId: string) {
+  return user.id === authorId;
+}
+
+export function canDeleteAnnouncement(user: Student, authorId: string) {
+  if (user.id === authorId) return true;
+  return user.role === "ketua" || user.role === "wakil";
+}
+
+export function canPinAnnouncement(user: Student) {
+  return user.role === "ketua" || user.role === "wakil";
+}
+
 export function getAnnouncementCategories(user: Student): string[] {
   if (user.role === "ketua" || user.role === "wakil") {
     return ["INFO", "AKADEMIK", "KAS", "URGENT"];

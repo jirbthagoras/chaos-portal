@@ -2,6 +2,7 @@ node_modules/
 .next/
 out/
 build/
+.playwright-mcp/
 
 data/
 public/uploads/

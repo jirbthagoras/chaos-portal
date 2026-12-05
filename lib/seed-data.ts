@@ -132,7 +132,7 @@ export const announcementSeed = [
   },
   {
     title: "Rekap Iuran Kas Mingguan Bulan Desember (Rp 5.000 / Senin)",
-    category: "KEUANGAN",
+    category: "KAS",
     authorNickname: "ALEXA",
     isPinned: false,
     content:

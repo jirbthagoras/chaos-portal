@@ -9,7 +9,7 @@ import {
 } from "@/lib/queries";
 import { requireDashboardUser } from "@/lib/auth";
 import { roleLabel } from "@/lib/roles";
-import { Badge, ButtonLink, Card, EmptyState, Icon, SectionHeading, StatCard } from "@/components/ui";
+import { Badge, ButtonLink, Card, EmptyState, Icon, SectionHeading, StatCard, announcementTone } from "@/components/ui";
 import { deadlineState, formatCompactRupiah, formatDate, shortDate } from "@/lib/utils";
 
 const dayNames = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
@@ -109,9 +109,10 @@ export default async function DashboardOverviewPage() {
                 <Link key={item.id} href="/dashboard/pengumuman" className="block">
                   <Card className="p-gutter-md flex flex-col gap-2 hover:-translate-y-0.5 transition-transform">
                     <div className="flex items-center justify-between gap-2">
-                      <Badge tone={item.isPinned ? "coral" : "cyan"}>
-                        {item.isPinned ? "PINNED" : item.category}
-                      </Badge>
+                      <div className="flex items-center gap-2 flex-wrap">
+                        {item.isPinned ? <Badge tone="dark">PINNED</Badge> : null}
+                        <Badge tone={announcementTone(item.category)}>{item.category}</Badge>
+                      </div>
                       <span className="font-label text-label-sm text-muted">{shortDate(item.createdAt)}</span>
                     </div>
                     <span className="font-title text-title-md text-ink">{item.title}</span>
