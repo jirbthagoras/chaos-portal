@@ -7,7 +7,7 @@ import { z } from "zod";
 import { db } from "@/lib/db";
 import { announcementComments, announcements } from "@/lib/db/schema";
 import { requireDashboardUser } from "@/lib/auth";
-import { canManageAnnouncements } from "@/lib/roles";
+import { canManageAnnouncements, getAnnouncementCategories } from "@/lib/roles";
 
 export type FormState = { error?: string; success?: string };
 
@@ -30,10 +30,21 @@ export async function createAnnouncementAction(
   if (!canManageAnnouncements(user)) {
     return { error: "Kamu tidak berhak membuat pengumuman." };
   }
+
+  const allowedCategories = getAnnouncementCategories(user);
+  if (allowedCategories.length === 0) {
+    return { error: "Tidak berhak membuat pengumuman." };
+  }
+
+  const category = String(formData.get("category") ?? "INFO");
+  if (!allowedCategories.includes(category)) {
+    return { error: `Kategori "${category}" tidak diizinkan untuk role ${user.role}.` };
+  }
+
   const parsed = announcementSchema.safeParse({
     title: formData.get("title"),
     content: formData.get("content"),
-    category: formData.get("category") || "INFO",
+    category: category,
   });
   if (!parsed.success) {
     return { error: parsed.error.issues[0]?.message ?? "Input tidak valid." };
@@ -85,20 +96,37 @@ export async function updateAnnouncementAction(
 
 export async function deleteAnnouncementAction(formData: FormData) {
   const user = await requireDashboardUser();
-  if (!canManageAnnouncements(user)) throw new Error("Tidak berhak.");
   const id = String(formData.get("id") ?? "");
-  if (id) db.delete(announcements).where(eq(announcements.id, id)).run();
+  if (!id) return;
+  
+  const announcement = db.select().from(announcements).where(eq(announcements.id, id)).get();
+  if (!announcement) return;
+  
+  if (announcement.authorId !== user.id) {
+    if (!canManageAnnouncements(user)) throw new Error("Tidak berhak menghapus pengumuman ini.");
+  }
+  
+  db.delete(announcements).where(eq(announcements.id, id)).run();
   revalidate();
 }
 
 export async function togglePinAction(formData: FormData) {
   const user = await requireDashboardUser();
-  if (!canManageAnnouncements(user)) throw new Error("Tidak berhak.");
+  
   const id = String(formData.get("id") ?? "");
-  const current = db.select().from(announcements).where(eq(announcements.id, id)).get();
-  if (!current) return;
+  if (!id) return;
+  
+  const announcement = db.select().from(announcements).where(eq(announcements.id, id)).get();
+  if (!announcement) return;
+  
+  if (announcement.authorId !== user.id) {
+    if (user.role !== "ketua" && user.role !== "wakil") {
+      throw new Error("Hanya Ketua/Wakil yang bisa mem-pin/unpin pengumuman.");
+    }
+  }
+  
   db.update(announcements)
-    .set({ isPinned: !current.isPinned })
+    .set({ isPinned: !announcement.isPinned })
     .where(eq(announcements.id, id))
     .run();
   revalidate();

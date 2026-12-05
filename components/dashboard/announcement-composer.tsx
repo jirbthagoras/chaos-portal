@@ -6,8 +6,18 @@ import { Button, Card, Field, Icon, Input, Select, Textarea } from "@/components
 
 const initialState: FormState = {};
 
-export function AnnouncementComposer() {
+export function AnnouncementComposer({ userRole }: { userRole: string }) {
   const [state, formAction, pending] = useActionState(createAnnouncementAction, initialState);
+
+  const categories = userRole === "ketua" || userRole === "wakil"
+    ? ["INFO", "AKADEMIK", "KAS", "URGENT"]
+    : userRole === "sekretaris"
+      ? ["INFO", "URGENT"]
+      : userRole === "bendahara"
+        ? ["KAS"]
+        : userRole === "pj"
+          ? ["AKADEMIK"]
+          : [];
 
   return (
     <Card className="p-gutter-lg flex flex-col gap-gutter-md">
@@ -21,11 +31,12 @@ export function AnnouncementComposer() {
             <Input id="announcement-title" name="title" placeholder="Judul pengumuman" required />
           </Field>
           <Field label="Kategori" htmlFor="announcement-category">
-            <Select id="announcement-category" name="category" defaultValue="INFO">
-              <option value="INFO">Info</option>
-              <option value="AKADEMIK">Akademik</option>
-              <option value="KAS">Kas</option>
-              <option value="URGENT">Urgent</option>
+            <Select id="announcement-category" name="category" defaultValue={categories[0] ?? "INFO"}>
+              {categories.map((cat) => (
+                <option key={cat} value={cat}>
+                  {cat === "AKADEMIK" ? "Akademik" : cat === "KAS" ? "Kas" : cat === "URGENT" ? "Urgent" : "Info"}
+                </option>
+              ))}
             </Select>
           </Field>
         </div>

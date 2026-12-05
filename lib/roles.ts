@@ -15,7 +15,7 @@ export function roleLabel(role: string) {
   return ROLE_LABELS[role as Role] ?? role;
 }
 
-const announcementRoles = new Set(["ketua", "wakil", "sekretaris", "bendahara"]);
+const announcementRoles = new Set(["ketua", "wakil", "sekretaris", "bendahara", "pj"]);
 const activityRoles = new Set(["ketua", "wakil", "sekretaris"]);
 const academicAdminRoles = new Set(["ketua", "wakil", "sekretaris"]);
 const treasuryRoles = new Set(["ketua", "wakil", "bendahara"]);
@@ -23,6 +23,22 @@ const masterRoles = new Set(["ketua", "wakil"]);
 
 export function canManageAnnouncements(user: Student) {
   return announcementRoles.has(user.role);
+}
+
+export function getAnnouncementCategories(user: Student): string[] {
+  if (user.role === "ketua" || user.role === "wakil") {
+    return ["INFO", "AKADEMIK", "KAS", "URGENT"];
+  }
+  if (user.role === "sekretaris") {
+    return ["INFO", "URGENT"];
+  }
+  if (user.role === "bendahara") {
+    return ["KAS"];
+  }
+  if (user.role === "pj") {
+    return ["AKADEMIK"];
+  }
+  return [];
 }
 
 export function canManageActivity(user: Student) {

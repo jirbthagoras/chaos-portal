@@ -39,7 +39,7 @@ export default async function AnnouncementsPage() {
         action={<Badge tone="cyan">{announcements.length} posting</Badge>}
       />
 
-      {canManage ? <AnnouncementComposer /> : null}
+      {canManage ? <AnnouncementComposer userRole={user.role} /> : null}
 
       {announcements.length === 0 ? (
         <EmptyState title="Belum ada pengumuman" description="Forum masih sepi. Cek lagi nanti." />
