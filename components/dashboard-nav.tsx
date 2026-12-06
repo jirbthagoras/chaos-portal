@@ -19,6 +19,7 @@ const baseLinks = [
   { href: "/dashboard/pengumuman", label: "Pengumuman", icon: "campaign" },
   { href: "/dashboard/tugas", label: "Tugas", icon: "task_alt" },
   { href: "/dashboard/matkul", label: "Mata Kuliah", icon: "menu_book" },
+  { href: "/dashboard/kelompok", label: "Kelompok", icon: "groups" },
   { href: "/dashboard/kas", label: "Kas Kelas", icon: "payments" },
   { href: "/dashboard/jadwal", label: "Jadwal", icon: "calendar_month" },
 ];

@@ -194,6 +194,62 @@ export const activityLogs = sqliteTable("activity_logs", {
   createdAt: text("created_at").notNull().default(now),
 });
 
+export const teamBatches = sqliteTable(
+  "team_batches",
+  {
+    id: text("id").primaryKey(),
+    title: text("title").notNull(),
+    courseId: text("course_id").references(() => courses.id, {
+      onDelete: "set null",
+    }),
+    description: text("description"),
+    generationMode: text("generation_mode").notNull().default("manual"),
+    createdBy: text("created_by")
+      .notNull()
+      .references(() => students.id, { onDelete: "cascade" }),
+    createdAt: text("created_at").notNull().default(now),
+    updatedAt: text("updated_at").notNull().default(now),
+  },
+  (t) => [index("team_batches_course_idx").on(t.courseId)],
+);
+
+export const teamGroups = sqliteTable(
+  "team_groups",
+  {
+    id: text("id").primaryKey(),
+    batchId: text("batch_id")
+      .notNull()
+      .references(() => teamBatches.id, { onDelete: "cascade" }),
+    groupNumber: integer("group_number").notNull(),
+    groupName: text("group_name").notNull(),
+    leaderStudentId: text("leader_student_id").references(() => students.id, {
+      onDelete: "set null",
+    }),
+  },
+  (t) => [index("team_groups_batch_idx").on(t.batchId)],
+);
+
+export const teamMembers = sqliteTable(
+  "team_members",
+  {
+    id: text("id").primaryKey(),
+    batchId: text("batch_id")
+      .notNull()
+      .references(() => teamBatches.id, { onDelete: "cascade" }),
+    groupId: text("group_id")
+      .notNull()
+      .references(() => teamGroups.id, { onDelete: "cascade" }),
+    studentId: text("student_id")
+      .notNull()
+      .references(() => students.id, { onDelete: "cascade" }),
+  },
+  (t) => [
+    uniqueIndex("team_members_batch_student_idx").on(t.batchId, t.studentId),
+    uniqueIndex("team_members_group_student_idx").on(t.groupId, t.studentId),
+    index("team_members_group_idx").on(t.groupId),
+  ],
+);
+
 export type Student = typeof students.$inferSelect;
 export type Course = typeof courses.$inferSelect;
 export type CourseSession = typeof courseSessions.$inferSelect;
@@ -204,3 +260,6 @@ export type AnnouncementComment = typeof announcementComments.$inferSelect;
 export type KasPayment = typeof kasPayments.$inferSelect;
 export type KasExpense = typeof kasExpenses.$inferSelect;
 export type ActivityLog = typeof activityLogs.$inferSelect;
+export type TeamBatch = typeof teamBatches.$inferSelect;
+export type TeamGroup = typeof teamGroups.$inferSelect;
+export type TeamMember = typeof teamMembers.$inferSelect;

@@ -20,6 +20,7 @@ const activityRoles = new Set(["ketua", "wakil", "sekretaris"]);
 const academicAdminRoles = new Set(["ketua", "wakil", "sekretaris"]);
 const treasuryRoles = new Set(["ketua", "wakil", "bendahara"]);
 const masterRoles = new Set(["ketua", "wakil"]);
+const teamRoles = new Set(["ketua", "wakil", "sekretaris"]);
 
 export function canManageAnnouncements(user: Student) {
   return announcementRoles.has(user.role);
@@ -74,6 +75,10 @@ export function canManageTreasury(user: Student) {
 
 export function canManageMaster(user: Student) {
   return masterRoles.has(user.role);
+}
+
+export function canManageTeams(user: Student) {
+  return teamRoles.has(user.role);
 }
 
 export function canComment(user: Student | null): user is Student {

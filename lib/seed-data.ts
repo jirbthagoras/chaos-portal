@@ -212,3 +212,49 @@ export const activitySeed = [
     color: "#FDA4AF",
   },
 ];
+
+export type TeamBatchSeed = {
+  title: string;
+  courseId: string | null;
+  description: string;
+  generationMode: "random" | "balanced_gender" | "manual";
+  authorNickname: string;
+  groups: {
+    name: string;
+    leaderNickname: string | null;
+    memberNicknames: string[];
+  }[];
+};
+
+export const teamBatchSeed: TeamBatchSeed[] = [
+  {
+    title: "Proyek Akhir Sistem Basis Data",
+    courseId: "432-241-107",
+    description:
+      "Pembagian kelompok proyek akhir SBD. Setiap kelompok mengerjakan satu studi kasus normalisasi hingga implementasi.",
+    generationMode: "balanced_gender",
+    authorNickname: "ARKHAN",
+    groups: [
+      {
+        name: "Kelompok 1",
+        leaderNickname: "JABRIEL",
+        memberNicknames: ["JABRIEL", "ALEXA", "ARDAN", "INAYAH"],
+      },
+      {
+        name: "Kelompok 2",
+        leaderNickname: "FAUZAN",
+        memberNicknames: ["FAUZAN", "CIVILIA", "DAMAR", "NAJWA"],
+      },
+      {
+        name: "Kelompok 3",
+        leaderNickname: "WILDAN",
+        memberNicknames: ["WILDAN", "CALLYSTA", "ARKHAN", "NIKITA"],
+      },
+      {
+        name: "Kelompok 4",
+        leaderNickname: "BAGAS",
+        memberNicknames: ["BAGAS", "NADYA", "DIMAS", "RAFI"],
+      },
+    ],
+  },
+];

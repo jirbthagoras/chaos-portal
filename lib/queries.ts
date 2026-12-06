@@ -13,6 +13,9 @@ import {
   materials,
   students,
   tasks,
+  teamBatches,
+  teamGroups,
+  teamMembers,
   userTaskProgress,
 } from "@/lib/db/schema";
 
@@ -138,4 +141,117 @@ export function getDashboardCounts() {
   const pendingTasks = db.select().from(tasks).all().length;
   const pinned = db.select().from(announcements).where(eq(announcements.isPinned, true)).all().length;
   return { studentCount, courseCount, pendingTasks, pinned };
+}
+
+export type TeamMemberView = {
+  id: string;
+  groupId: string;
+  studentId: string;
+  no: number;
+  fullName: string;
+  nickname: string;
+  nim: string;
+  gender: string;
+};
+
+export type TeamGroupView = {
+  id: string;
+  groupNumber: number;
+  groupName: string;
+  leaderStudentId: string | null;
+  members: TeamMemberView[];
+};
+
+export type TeamBatchView = {
+  id: string;
+  title: string;
+  courseId: string | null;
+  courseName: string | null;
+  description: string | null;
+  generationMode: string;
+  createdBy: string;
+  creatorNickname: string | null;
+  createdAt: string;
+  updatedAt: string;
+  groups: TeamGroupView[];
+};
+
+export function getTeamBatchesWithDetails(): TeamBatchView[] {
+  const batches = db
+    .select({
+      id: teamBatches.id,
+      title: teamBatches.title,
+      courseId: teamBatches.courseId,
+      courseName: courses.name,
+      description: teamBatches.description,
+      generationMode: teamBatches.generationMode,
+      createdBy: teamBatches.createdBy,
+      creatorNickname: students.nickname,
+      createdAt: teamBatches.createdAt,
+      updatedAt: teamBatches.updatedAt,
+    })
+    .from(teamBatches)
+    .leftJoin(courses, eq(teamBatches.courseId, courses.id))
+    .leftJoin(students, eq(teamBatches.createdBy, students.id))
+    .orderBy(desc(teamBatches.createdAt))
+    .all();
+
+  if (batches.length === 0) return [];
+
+  const groups = db
+    .select()
+    .from(teamGroups)
+    .orderBy(asc(teamGroups.groupNumber))
+    .all();
+
+  const memberRows = db
+    .select({
+      id: teamMembers.id,
+      batchId: teamMembers.batchId,
+      groupId: teamMembers.groupId,
+      studentId: teamMembers.studentId,
+      no: students.no,
+      fullName: students.fullName,
+      nickname: students.nickname,
+      nim: students.nim,
+      gender: students.gender,
+    })
+    .from(teamMembers)
+    .leftJoin(students, eq(teamMembers.studentId, students.id))
+    .orderBy(asc(students.no))
+    .all();
+
+  const membersByGroup = new Map<string, TeamMemberView[]>();
+  for (const row of memberRows) {
+    const list = membersByGroup.get(row.groupId) ?? [];
+    list.push({
+      id: row.id,
+      groupId: row.groupId,
+      studentId: row.studentId,
+      no: row.no ?? 0,
+      fullName: row.fullName ?? "Tidak diketahui",
+      nickname: row.nickname ?? "?",
+      nim: row.nim ?? "-",
+      gender: row.gender ?? "-",
+    });
+    membersByGroup.set(row.groupId, list);
+  }
+
+  const groupsByBatch = new Map<string, TeamGroupView[]>();
+  for (const group of groups) {
+    const list = groupsByBatch.get(group.batchId) ?? [];
+    list.push({
+      id: group.id,
+      groupNumber: group.groupNumber,
+      groupName: group.groupName,
+      leaderStudentId: group.leaderStudentId,
+      members: membersByGroup.get(group.id) ?? [],
+    });
+    groupsByBatch.set(group.batchId, list);
+  }
+
+  return batches.map((batch) => ({
+    ...batch,
+    groups: groupsByBatch.get(batch.id) ?? [],
+  }));
 }

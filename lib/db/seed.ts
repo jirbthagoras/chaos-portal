@@ -15,6 +15,9 @@ import {
   materials,
   students,
   tasks,
+  teamBatches,
+  teamGroups,
+  teamMembers,
 } from "./schema";
 import {
   activitySeed,
@@ -24,6 +27,7 @@ import {
   sessionSeed,
   studentSeed,
   taskSeed,
+  teamBatchSeed,
 } from "../seed-data";
 
 function makePlaceholder(color: string, label: string) {
@@ -59,6 +63,9 @@ export async function seedDatabase({ force = false }: { force?: boolean } = {}) 
 
   if (force) {
     sqlite.exec(`
+      DELETE FROM team_members;
+      DELETE FROM team_groups;
+      DELETE FROM team_batches;
       DELETE FROM announcement_comments;
       DELETE FROM announcements;
       DELETE FROM user_task_progress;
@@ -227,6 +234,46 @@ export async function seedDatabase({ force = false }: { force?: boolean } = {}) 
 
   for (const item of expenseSeed) {
     db.insert(kasExpenses).values(item).run();
+  }
+
+  for (const batch of teamBatchSeed) {
+    const batchId = randomUUID();
+    db.insert(teamBatches)
+      .values({
+        id: batchId,
+        title: batch.title,
+        courseId: batch.courseId,
+        description: batch.description,
+        generationMode: batch.generationMode,
+        createdBy: studentId(batch.authorNickname, nicknameToId),
+      })
+      .run();
+
+    batch.groups.forEach((group, index) => {
+      const groupId = randomUUID();
+      db.insert(teamGroups)
+        .values({
+          id: groupId,
+          batchId,
+          groupNumber: index + 1,
+          groupName: group.name,
+          leaderStudentId: group.leaderNickname
+            ? studentId(group.leaderNickname, nicknameToId)
+            : null,
+        })
+        .run();
+
+      for (const nickname of group.memberNicknames) {
+        db.insert(teamMembers)
+          .values({
+            id: randomUUID(),
+            batchId,
+            groupId,
+            studentId: studentId(nickname, nicknameToId),
+          })
+          .run();
+      }
+    });
   }
 
   return { seeded: true };

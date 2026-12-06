@@ -125,6 +125,34 @@ const statements = [
     uploaded_by TEXT NOT NULL,
     created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
   )`,
+  `CREATE TABLE IF NOT EXISTS team_batches (
+    id TEXT PRIMARY KEY,
+    title TEXT NOT NULL,
+    course_id TEXT REFERENCES courses(id) ON DELETE SET NULL,
+    description TEXT,
+    generation_mode TEXT NOT NULL DEFAULT 'manual',
+    created_by TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+    created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
+    updated_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
+  )`,
+  `CREATE INDEX IF NOT EXISTS team_batches_course_idx ON team_batches (course_id)`,
+  `CREATE TABLE IF NOT EXISTS team_groups (
+    id TEXT PRIMARY KEY,
+    batch_id TEXT NOT NULL REFERENCES team_batches(id) ON DELETE CASCADE,
+    group_number INTEGER NOT NULL,
+    group_name TEXT NOT NULL,
+    leader_student_id TEXT REFERENCES students(id) ON DELETE SET NULL
+  )`,
+  `CREATE INDEX IF NOT EXISTS team_groups_batch_idx ON team_groups (batch_id)`,
+  `CREATE TABLE IF NOT EXISTS team_members (
+    id TEXT PRIMARY KEY,
+    batch_id TEXT NOT NULL REFERENCES team_batches(id) ON DELETE CASCADE,
+    group_id TEXT NOT NULL REFERENCES team_groups(id) ON DELETE CASCADE,
+    student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE
+  )`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS team_members_batch_student_idx ON team_members (batch_id, student_id)`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS team_members_group_student_idx ON team_members (group_id, student_id)`,
+  `CREATE INDEX IF NOT EXISTS team_members_group_idx ON team_members (group_id)`,
 ];
 
 let ensured = false;
